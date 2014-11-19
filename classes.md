@@ -1,4 +1,4 @@
-## Planning for b2 classes.
+## Planning for b2 classes
 
 ### number
 
