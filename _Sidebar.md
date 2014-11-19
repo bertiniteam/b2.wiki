@@ -7,5 +7,6 @@
 - [[Coding tools|code_tools]]
 - [[Developer guidelines|dev_guidelines]]
 - [[Class planning|classes]]
+- [[Milestones|milestones]]
 
 ##[Bertini 1.x webpage](http://bertini.nd.edu)
