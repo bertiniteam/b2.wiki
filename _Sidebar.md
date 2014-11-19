@@ -1,5 +1,9 @@
-topic 1
+[[Front page|b2_wiki]]
 
-topic 2
+[[General description|general_description]]
 
-topic 3
+[[Users' guide|guide]]
+
+[[Developer resources|dev_resources]]
+
+[Bertini 1.x webpage(http://bertini.nd.edu)]
