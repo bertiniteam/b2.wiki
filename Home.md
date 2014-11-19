@@ -1,5 +1,8 @@
-#Welcome to the b2 wiki!
+##Welcome to the b2 wiki!
 
-##Introduction
+###Introduction
 
-Bertini is software for computing numerical approximations of the solutions of polynomial systems.  b2 (Bertini 2.x) is the redevelopment of classic Bertini (1.x).
+Bertini is software for numerical algebraic geometry, i.e., software for computing and using numerical approximations of the solutions of polynomial systems.  b2 (Bertini 2.x) is our nickname for the redevelopment of [classic Bertini (1.x)](http://bertini.nd.edu).
+
+
+
