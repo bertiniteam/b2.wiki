@@ -1,7 +1,5 @@
 [[Front page|b2_wiki]]
 
-[[General description|general_description]]
-
 [[Users' guide|guide]]
 
 [[Developer resources|dev_resources]]
