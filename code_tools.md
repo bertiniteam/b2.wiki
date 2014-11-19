@@ -10,3 +10,7 @@ b2 is being written in C++ and python, making use of a variety of libraries.  Th
 
 ### boost
 
+### github (!)
+
+### sourcetree (optional)
+
