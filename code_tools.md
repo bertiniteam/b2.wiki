@@ -1,0 +1,12 @@
+##Coding tools for b2 development
+
+b2 is being written in C++ and python, making use of a variety of libraries.  These are described below.
+
+### C++
+
+### python
+
+### GMP/MPFR
+
+### boost
+
