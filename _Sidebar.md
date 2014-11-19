@@ -1,4 +1,4 @@
-[[Front page|b2_wiki]]
+[[b2 front page|Home]]
 
 [[Users' guide|guide]]
 
