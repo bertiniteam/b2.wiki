@@ -1,6 +1,8 @@
 ###Admin: 
-- Create wiki.
++ Create wiki.
++ Decide on initial milestones.
 - Decide on review form structure.
+- Prep github repo to allow for standard branches (review, dev, release candidate, release).
 - Develop test suite.
 - Build cron job for daily testing on test suite.
 - Set up bug tracker.
