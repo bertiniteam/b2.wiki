@@ -6,4 +6,4 @@
 
 [[Developer resources|dev_resources]]
 
-[Bertini 1.x webpage(http://bertini.nd.edu)]
+[Bertini 1.x webpage](http://bertini.nd.edu)
