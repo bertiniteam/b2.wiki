@@ -3,7 +3,7 @@
 ##[[Users' guide|guide]]
 
 ##Developer resources
-- [[Planning tools|dev_resources]]
+- [[Planning tools|planning_tools]]
 - [[Coding tools|code_tools]]
 - [[Developer guidelines|dev_guidelines]]
 - [[Class planning|classes]]
