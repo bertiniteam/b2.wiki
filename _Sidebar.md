@@ -2,10 +2,10 @@
 
 ##[[Users' guide|guide]]
 
-##[[Developer resources|dev_resources]]
-- Planning tools
-- Coding tools
-- Developer guidelines
-- Class planning
+##Developer resources
+- [[Planning tools|dev_resources]]
+- [[Coding tools|code_tools]]
+- [[Developer guidelines|dev_guidelines]]
+- [[Class planning|classes]]
 
 ##[Bertini 1.x webpage](http://bertini.nd.edu)
