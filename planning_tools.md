@@ -1,6 +1,6 @@
-#Planning tools for b2 development
+##Planning tools for b2 development
 
-##PlantUML
+###PlantUML
 
 [PlantUML](http://plantuml.sourceforge.net/index.html) is nice code for rapidly producing diagrams, flowcharts, and other figures useful for planning.  
 
