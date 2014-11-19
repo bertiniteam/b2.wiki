@@ -1,4 +1,4 @@
-#Planning resources for b2 development
+#Planning tools for b2 development
 
 ##PlantUML
 
