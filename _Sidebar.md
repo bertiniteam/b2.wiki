@@ -1,7 +1,11 @@
-[[b2 front page|Home]]
+##[[b2 front page|Home]]
 
-[[Users' guide|guide]]
+##[[Users' guide|guide]]
 
-[[Developer resources|dev_resources]]
+##[[Developer resources|dev_resources]]
+- Planning tools
+- Coding tools
+- Developer guidelines
+- Class planning
 
-[Bertini 1.x webpage](http://bertini.nd.edu)
+##[Bertini 1.x webpage](http://bertini.nd.edu)
