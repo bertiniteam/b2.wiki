@@ -8,5 +8,6 @@
 - [[Developer guidelines|dev_guidelines]]
 - [[Class planning|classes]]
 - [[Milestones|milestones]]
+- [[Miscellaneous|misc]]
 
 ##[Bertini 1.x webpage](http://bertini.nd.edu)
