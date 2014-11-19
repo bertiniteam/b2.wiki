@@ -7,7 +7,7 @@
 To use PlantUML, grab the jar file from the [development page](http://plantuml.sourceforge.net/download.html) and save it somewhere on your hard drive, say SOMEPATH.
 
 To use it, produce a .uml file, say FILE.uml, and use the command
-`java -jar SOMEPATH/plantuml.jar FILE.uml`
+    `java -jar SOMEPATH/plantuml.jar FILE.uml`
 to produce a .png figure.  
 
 More advanced features are available - see [this page](http://plantuml.sourceforge.net/screenshot.html) for some nice examples.
