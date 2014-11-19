@@ -6,11 +6,14 @@
 
 To use PlantUML, grab the jar file from the [development page](http://plantuml.sourceforge.net/download.html) and save it somewhere on your hard drive, say SOMEPATH.
 
-To use it, produce a .uml file, say FILE.uml, and use the command
+To use it, produce a .uml file (or whatever extension you want, it just has to be a text file), say FILE.uml, and use the command
 ```
 java -jar SOMEPATH/plantuml.jar FILE.uml
 ```
-to produce a .png figure.  
+to produce a .png figure.  PNG is the default output format.  If you want scalable EPS, and to process all .uml files in current directory, just tell PlantUML:
+```
+java -jar SOMEPATH/plantuml.jar -teps *.uml
+```  
 
 More advanced features are available - see [this page](http://plantuml.sourceforge.net/screenshot.html) for some nice examples.
 
