@@ -1,4 +1,4 @@
-#Planning resources
+#Planning resources for b2 development
 
 ##PlantUML
 
@@ -14,4 +14,3 @@ to produce a .png figure.
 
 More advanced features are available - see [this page](http://plantuml.sourceforge.net/screenshot.html) for some nice examples.
 
-#Coding resources
