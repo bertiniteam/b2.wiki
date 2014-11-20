@@ -23,5 +23,9 @@ specific libraries we intent on using:
 ### GitHub (!)
 The gracious host for this free project.
 
+Two nice tutorials:
+[Github](https://www.atlassian.com/git/tutorials/setting-up-a-repository)
+[Branching](http://nvie.com/posts/a-successful-git-branching-model)
+
 ### sourcetree (optional)
 One of many excellent options for project flow.
