@@ -4,7 +4,7 @@ Bertini development is open to all, but there is an extensive review process for
 
 ### Code style
 
-b2 code is expected to conform to the [Google's C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.html).  There are many links in this guide; it may be most useful for newbies to read through some existing b2 code and try to infer the conventions, referring to the Style Guide (or asking a current developer) about new situations.
+b2 code is expected to conform to the [Google's C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.html). 
 
 ### Documentation expectations
 
