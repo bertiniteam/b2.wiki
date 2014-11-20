@@ -3,14 +3,25 @@
 b2 is being written in C++ and python, making use of a variety of libraries.  These are described below, along with other tools useful or necessary for development.
 
 ### C++
+c++11 being the minimal standard, and desiring to make use of at least one c++14 feature (make_unique)
 
 ### python
+isympy  --  This library solves the problem of an interactive interface with a symbolic engine.
 
 ### GMP/MPFR
+'The' solution to long numbers.  We will specifically use the Boost.Multiprecision library
 
-### boost
+### Boost
+Can enough positive things be said about this suite of libraries?  [boost.org](http://www.boost.org)
+specific libraries we intent on using:
+1. Multiprecision
+2. Filesystem
+3. Unit_test
+4. Python
 
-### github (!)
+
+### GitHub (!)
+The gracious host for this free project.
 
 ### sourcetree (optional)
-
+One of many excellent options for project flow.
