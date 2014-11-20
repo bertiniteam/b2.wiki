@@ -2,7 +2,10 @@ The point of this page is to record nuggets of desired functionality (at any lev
 
 ### Loops in definitions of functions
 
-Want to allow for `for` loops when defining functions, e.g., for i from 1 to 3 f[i]=x[i]+x[i+1].
+Want to allow for `for` loops when defining functions, e.g., 
+```
+for i from 1 to 3 f[i]=x[i]+x[i+1]
+```
 
 ### Tracker death
 
