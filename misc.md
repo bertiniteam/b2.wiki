@@ -6,6 +6,7 @@ Want to allow for `for` loops when defining functions, e.g.,
 ```
 for i from 1 to 3 f[i]=x[i]+x[i+1]
 ```
+This syntax for this kind of thing which appears in the released version of b2 will probably be limited by either Python or C++ syntax, which ever is easier for the user to use.
 
 ### Tracker death
 
