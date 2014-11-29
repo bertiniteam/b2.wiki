@@ -15,7 +15,9 @@ The most fundamental class in Bertini is the adaptive multiple precision number.
 ### matrix
 
 ### polynomial
+![b2 polynomial class](http://danielthebrake.org/hosted_images/polynomial_class.png)
 
 ### system
 
 ### homotopy
+![b2 homotopy class](http://danielthebrake.org/hosted_images/homotopy_class_001.png)
