@@ -1,3 +1,13 @@
+###Goals:
+- 2/1:  Get Jenkins running
+- 3/1:  Have number, vector, and matrix classes done (excluding matrix operations)
+- 4/15: Have polynomial, system, homotopy classes done
+- 5/15: Have basic matrix operations done
+- 6/1:  Be able to parse in a homotopy
+- 6/15: Be able to evaluate a homotopy and the Jacobian
+- 7/15: Track a path (with homotopy provided)
+- 8/15: Total degree 0-dimensional run complete (including automatic start system creation)
+
 ###Admin: 
 - `Start wiki.`
 - `Decide on some initial milestones.`
