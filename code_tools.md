@@ -34,7 +34,7 @@ One of many excellent options for project flow.
 
 
 
-### Getting started to develop for B2
+### Getting started with b2 automated building and testing
 
 The development pattern for B2 includes Unit Testing, frequent Git commits, automated building, and so on.  To be set up to develop, you need some tools.  This will guide you through the process.  If during the process, you encounter difficulty or this guide is lacking, please modify this guide as you see fit.
 
