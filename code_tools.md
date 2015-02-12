@@ -5,15 +5,24 @@ b2 is being written in C++ and python, making use of a variety of libraries.  Th
 ### C++
 c++11 being the minimal standard, and desiring to make use of at least one c++14 feature (make_unique)
 
+the following [programming idioms](https://en.wikipedia.org/wiki/Programming_idiom) should be used, where possible:
+
+* [move-enabled classes](http://www.cprogramming.com/c++11/rvalue-references-and-move-semantics-in-c++11.html)
+* [copy-and-swap](https://stackoverflow.com/questions/3279543/what-is-the-copy-and-swap-idiom)
+* do you have some suggestions?  [here](https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms) is a list of examples.
+
+additionally, all functions, members, and methods should be well-documented using [Doxygen](http://www.stack.nl/~dimitri/doxygen/)
+
 ### python
-isympy  --  This library solves the problem of an interactive interface with a symbolic engine.
+[isympy](http://www.sympy.org/en/index.html)  --  This library solves the problem of an interactive interface with a symbolic engine.
 
 ### GMP/MPFR
 'The' solution to long numbers.  We will specifically use the Boost.Multiprecision library
 
 ### Boost
 Can enough positive things be said about this suite of libraries?  [boost.org](http://www.boost.org)
-specific libraries we intent on using:
+specific libraries we intend on using:
+
 1. Multiprecision
 2. Filesystem
 3. Unit_test
