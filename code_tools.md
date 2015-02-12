@@ -25,11 +25,11 @@ specific libraries we intend on using:
 
 1. Multiprecision
 2. Filesystem
-3. Unit_test
+3. Unit_test [tutorial](http://www.boost.org/doc/libs/1_43_0/libs/test/doc/html/tutorials/new-year-resolution.html) [docs (a little dated,but usable)](http://www.boost.org/doc/libs/1_34_1/libs/test/doc/components/test_tools/reference/index.html)
 4. Python
 
 
-### GitHub (!)
+### GitHub
 The gracious host for this free project.
 
 Two nice tutorials:
@@ -38,12 +38,13 @@ Two nice tutorials:
 
 [Branching](http://nvie.com/posts/a-successful-git-branching-model)
 
-### sourcetree (optional)
-One of many excellent options for project flow.
+### SourceTree (optional)
+
+[SourceTree](https://www.atlassian.com/software/sourcetree/overview) is a program from [Atlassian](https://www.atlassian.com/), one of many excellent GUI options for project flow.
 
 
 
-### Getting started with b2 automated building and testing
+### How-To:  Getting started with b2 automated building and testing
 
 The development pattern for B2 includes Unit Testing, frequent Git commits, automated building, and so on.  To be set up to develop, you need some tools.  This will guide you through the process.  If during the process, you encounter difficulty or this guide is lacking, please modify this guide as you see fit.
 
