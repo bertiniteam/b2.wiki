@@ -37,6 +37,9 @@ A templated linear algebra library, [Eigen](http://eigen.tuxfamily.org/index.php
 
 [another tutorial](http://www.quantstart.com/articles/Eigen-Library-for-Matrix-Algebra-in-C)
 
+[On using OpenMP](http://eigen.tuxfamily.org/dox/TopicMultiThreading.html)
+
+
 ### GitHub
 The gracious host for this free project.
 
