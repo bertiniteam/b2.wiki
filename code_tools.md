@@ -28,6 +28,11 @@ specific libraries we intend on using:
 3. Unit_test [tutorial](http://www.boost.org/doc/libs/1_43_0/libs/test/doc/html/tutorials/new-year-resolution.html) [docs (a little dated,but usable)](http://www.boost.org/doc/libs/1_34_1/libs/test/doc/components/test_tools/reference/index.html)
 4. Python
 
+### Eigen
+
+A templated linear algebra library, [Eigen](http://eigen.tuxfamily.org/index.php?title=Main_Page) is capable of performing linear algebra with user-defined number types.  Their [documentation](http://eigen.tuxfamily.org/index.php?title=Main_Page#Documentation) has some nice tutorials and a quick-start guide.  The library is really easy to use!
+
+[another tutorial](http://www.quantstart.com/articles/Eigen-Library-for-Matrix-Algebra-in-C)
 
 ### GitHub
 The gracious host for this free project.
