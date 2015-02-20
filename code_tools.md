@@ -19,6 +19,9 @@ additionally, all functions, members, and methods should be well-documented usin
 ### python
 [isympy](http://www.sympy.org/en/index.html)  --  This library solves the problem of an interactive interface with a symbolic engine.
 
+[csympi](https://github.com/sympy/csympy) -- A C++ library for using Sympy.  Potentially a good library to use.
+
+
 ### GMP/MPFR
 'The' solution to long numbers.  We will specifically use the Boost.Multiprecision library
 
