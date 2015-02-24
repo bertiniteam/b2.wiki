@@ -106,3 +106,27 @@ The development pattern for B2 includes Unit Testing, frequent Git commits, auto
 19. **Edit your job** as necessary to get it the way you like.  
 
 20. **Revise this guide** to reflect diversions you had to make to get going. The more details the better! 
+
+
+### Compiling the b2 documentation
+
+The Bertini 2 documentation is assembled using Doxygen.  All code (prototypes and classes) are expected to be commented using Doxygen, for the purpose of automatic documentation generation.  In addition, flow charts and other UML documents are expected to be inline with these comments.  
+
+Here is a guide on how to prepare to build the documentation on your computer.  You should only need to do this if you are a developer.
+
+1. Install [Doxygen](http://www.doxygen.org) on your computer.  (homebrew if you are on mac)
+
+2. Install [PlantUML](http://plantuml.sourceforge.net) on your computer.  (homebrew if you are on mac)
+
+3. Install [GraphViz](http://www.graphviz.org/) on your computer.  (homebrew if you are on mac)
+
+4. Define an environment variable, `PLANTUML_JAR_PATH`, as the path to the directory _containing_ `plantuml.jar`.  Consider making this variable persistent if you will generate the documentation repeatedly across logins.
+
+5. Move to the `doc` folder, probably at `b2/core/doc`.  
+
+6. Run Doxygen, as `doxygen bertini.doxy.config`.
+
+7. Inspect the generated documentation, which should show up at `b2/core/doc/generated_documentation/doc.bertini/`.   The root is named, of course, `index.html`. 
+
+8. Update this set of instructions if your setup process varied. 
+
