@@ -42,6 +42,9 @@ A templated linear algebra library, [Eigen](http://eigen.tuxfamily.org/index.php
 
 [On using OpenMP](http://eigen.tuxfamily.org/dox/TopicMultiThreading.html)
 
+[On extending the Eigen types](http://eigen.tuxfamily.org/dox/TopicCustomizingEigen.html)
+
+
 
 ### GitHub
 The gracious host for this free project.
