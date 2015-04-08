@@ -1,6 +1,27 @@
 contained how-to's:
+* [add source files](#addsource)
 * [testing](#jenkins)
 * [documentation](#doc)
+
+---
+
+### How-to: Add a source file to a built executable [addsource] ###
+
+So you want to add a new source or header file to an executable which is built by Autotools in the core?  Cool, here's how you do it.
+
+1. Find the `Makemodule.am` file for the executable.  It should be at `core/src/executablename/Makemodule.am`.
+
+2. Find the `programname_SOURCES` variable in the `Makemodule.am` file.
+
+3. Add the full path, relative to `core/`, to the list.
+
+4. Test compile.  `make`.  It should re-run `./configure` automatically, as you have changed included files.  If not, then you may need to rerun `./configure` with your options prior to `make`.
+
+5. Correct or amend these instructions if they were not complete.
+
+
+
+
 
 ---
 
