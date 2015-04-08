@@ -6,6 +6,7 @@
 - [[Planning tools|planning_tools]]
 - [[Coding tools|code_tools]]
 - [[Developer guidelines|dev_guidelines]]
+- [[Developer how-to's|dev_howto]]
 - [[Class planning|classes]]
 - [[Milestones|milestones]]
 - [[Miscellaneous|misc]]
