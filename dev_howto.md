@@ -1,5 +1,5 @@
-[testing](#jenkins)
-[documentation](#doc)
+* [testing](#jenkins)
+* [documentation](#doc)
 
 
 ### How-to:  Getting started with [Jenkins](http://jenkins-ci.org/) and b2 automated building and testing [jenkins] ###
