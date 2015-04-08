@@ -1,12 +1,12 @@
 contained how-to's:
-* [add source files](#addsource)
-* [add new built executable](#addexec)
-* [testing](#jenkins)
-* [documentation](#doc)
+* [add source files](#add-a-source-file)
+* [add new built executable](#add-a-new-executable)
+* [testing](#getting-started-with-testing)
+* [documentation](#compiling-the-b2-core-documentation)
 
 ---
 
-### How-to: Add a source file to a built executable [addsource] ###
+### Add a source file ###
 
 So you want to add a new source or header file to an executable which is built by Autotools in the core?  Cool, here's how you do it.
 
@@ -25,7 +25,7 @@ So you want to add a new source or header file to an executable which is built b
 ---
 
 
-###  How-to: Add a new executable to the b2 computational core   [addexec] ###
+###  Add a new executable ###
 
 Want to add a new compiled executable to be built when calling `make`?  Great, just follow these steps.
 
@@ -81,9 +81,9 @@ That should be about it.  Enjoy.
 
 ---
 
-### How-to:  Getting started with [Jenkins](http://jenkins-ci.org/) and b2 automated building and testing [jenkins] ###
+### Getting started with testing ###
 
-The development pattern for B2 includes Unit Testing, frequent Git commits, automated building, and so on.  To be set up to develop, you need some tools.  This will guide you through the process.  If during the process, you encounter difficulty or this guide is lacking, please modify this guide as you see fit.
+The development pattern for B2 includes Unit Testing, frequent Git commits, automated building, and so on.   We suggest you use [Jenkins](http://jenkins-ci.org/) to help automate the code-commit-build-test-report pattern. To be set up to develop, you need some tools.  This will guide you through the process.  If during the process, you encounter difficulty or this guide is lacking, please modify this guide as you see fit.
 
 1. **Choose a machine**.
 
@@ -131,7 +131,7 @@ The development pattern for B2 includes Unit Testing, frequent Git commits, auto
 ---
 
 
-### How-to: Compiling the b2 documentation [doc] ###
+### Compiling the b2 core documentation ###
 
 The Bertini 2 documentation is assembled using Doxygen.  All code (prototypes and classes) are expected to be commented using Doxygen, for the purpose of automatic documentation generation.  In addition, flow charts and other UML documents are expected to be inline with these comments.  
 
