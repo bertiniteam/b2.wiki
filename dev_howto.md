@@ -1,4 +1,4 @@
-contained how-to's:
+### Contents ###
 * [add source files](#add-a-source-file)
 * [add new built executable](#add-a-new-executable)
 * [testing](#getting-started-with-testing)
@@ -21,6 +21,7 @@ So you want to add a new source or header file to an executable which is built b
 5. Correct or amend these instructions if they were not complete.
 
 
+[contents](#contents)
 
 ---
 
@@ -79,6 +80,8 @@ Here's an example `Makemodule.am` file, for the `bertini2` executable:
 
 That should be about it.  Enjoy.
 
+[contents](#contents)
+
 ---
 
 ### Getting started with testing ###
@@ -127,6 +130,7 @@ The development pattern for B2 includes Unit Testing, frequent Git commits, auto
 
 20. **Revise this guide** to reflect diversions you had to make to get going. The more details the better! 
 
+[contents](#contents)
 
 ---
 
@@ -152,3 +156,8 @@ Here is a guide on how to prepare to build the documentation on your computer.  
 7. Inspect the generated documentation, which should show up at `b2/core/doc/generated_documentation/doc.bertini/`.   The root is named, of course, `index.html`. 
 
 8. Update this set of instructions if your setup process varied. 
+
+[contents](#contents)
+
+---
+
