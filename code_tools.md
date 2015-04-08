@@ -13,8 +13,9 @@ the following [programming idioms](https://en.wikipedia.org/wiki/Programming_idi
 
 additionally, all functions, members, and methods should be well-documented using [Doxygen](http://www.stack.nl/~dimitri/doxygen/)
 
-[Here](https://stackoverflow.com/questions/4421706/operator-overloading/4421719#4421719) is a great SO post about operators.
+[Here at stackoverflow.com](https://stackoverflow.com/questions/4421706/operator-overloading/4421719#4421719) is a great post about operators.
 
+A post about optimization is [here at eventhelix.com](https://www.eventhelix.com/RealtimeMantra/basics/OptimizingCAndCPPCode.htm)
 
 ### python
 [isympy](http://www.sympy.org/en/index.html)  --  This library solves the problem of an interactive interface with a symbolic engine.
