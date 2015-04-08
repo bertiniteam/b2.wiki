@@ -1,4 +1,4 @@
-### How-To:  Getting started with [Jenkins](http://jenkins-ci.org/) and b2 automated building and testing
+### How-to:  Getting started with [Jenkins](http://jenkins-ci.org/) and b2 automated building and testing
 
 The development pattern for B2 includes Unit Testing, frequent Git commits, automated building, and so on.  To be set up to develop, you need some tools.  This will guide you through the process.  If during the process, you encounter difficulty or this guide is lacking, please modify this guide as you see fit.
 
@@ -48,7 +48,7 @@ The development pattern for B2 includes Unit Testing, frequent Git commits, auto
 
 
 
-### Compiling the b2 documentation
+### How-to: Compiling the b2 documentation
 
 The Bertini 2 documentation is assembled using Doxygen.  All code (prototypes and classes) are expected to be commented using Doxygen, for the purpose of automatic documentation generation.  In addition, flow charts and other UML documents are expected to be inline with these comments.  
 
