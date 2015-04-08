@@ -1,5 +1,6 @@
 contained how-to's:
 * [add source files](#addsource)
+* [add new built executable](#addexec)
 * [testing](#jenkins)
 * [documentation](#doc)
 
@@ -19,6 +20,42 @@ So you want to add a new source or header file to an executable which is built b
 
 5. Correct or amend these instructions if they were not complete.
 
+
+
+---
+
+
+###  How-to: Add a new executable to the b2 computational core   [addexec] ###
+
+Want to add a new compiled executable to be built when calling `make`?  Great, just follow these steps.
+
+1. Add a new folder for the executable to `core/src/`.  Give it the name of the executable.  For example, if you want to add a new program called `atomsmasher`, then add the folder `core/src/atomsmasher'.
+
+2. Add the sources and headers to the appropriate folders.
+
+2.  Add a `Makemodule.am` file to the newly created directory.  `core/src/atomsmasher/Makemodule.am`.  It is just a plain text file with the `.am` extension, which is arbitrary.
+
+3. Add contents to the `Makemodule.am` file.  First, .  Then, list 
+  1. Write a comment for what the file is.
+  2. *Add* the program to the list of executables called `bin_PROGRAMS` using `+=`; do not overwrite the variable holding the list of executables using `+`.
+  3. List the sources, including headers, for the executable in the canonicalized variable `program_name_SOURCES`.  Use full pathnames.
+  4. List the libraries it will link against, most particularly the Boost or MPI libraries, in the `programname_LDADD` variable.  Libraries such as the math library (`-lm`) are found and added automatically to the list and do not need to be added.  When configure searches for Boost and MPI, the libraries are not added to the global list of necessary libraries; instead, the programmer specifies that a particular library needs them.
+  5. Add necessary flags for the compiler to `programname_CXXFLAGS`.  This is NOT the place for things like `-std=C++11`, but rather programmatically determined things, such as `$(BOOST_CPPFLAGS)`.
+4.  
+
+
+Here's an example `Makemodule.am` file, for the `bertini2` executable:
+    #this is src/test/classes/Makemodule.am
+
+    bin_PROGRAMS += bertini2
+    
+    bertini2_SOURCES = src/bertini/bertini.cpp include/bertini.hpp
+    
+    
+    
+    bertini2_LDADD = $(BOOST_FILESYSTEM_LIB) $(BOOST_SYSTEM_LIB)  $(BOOST_CHRONO_LIB) $(BOOST_REGEX_LIB) $(BOOST_TIMER_LIB) $(MPI_CXXLDFLAGS) $(BOOST_UNIT_TEST_FRAMEWORK_LIB) $(BOOST_SERIALIZATION_LIB)
+    
+    bertini2_CXXFLAGS = $(BOOST_CPPFLAGS)
 
 
 
