@@ -1,6 +1,8 @@
+contained how-to's:
 * [testing](#jenkins)
 * [documentation](#doc)
 
+---
 
 ### How-to:  Getting started with [Jenkins](http://jenkins-ci.org/) and b2 automated building and testing [jenkins] ###
 
@@ -49,7 +51,7 @@ The development pattern for B2 includes Unit Testing, frequent Git commits, auto
 20. **Revise this guide** to reflect diversions you had to make to get going. The more details the better! 
 
 
-
+---
 
 
 ### How-to: Compiling the b2 documentation [doc] ###
