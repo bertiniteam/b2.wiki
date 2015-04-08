@@ -29,36 +29,55 @@ So you want to add a new source or header file to an executable which is built b
 
 Want to add a new compiled executable to be built when calling `make`?  Great, just follow these steps.
 
-1. Add a new folder for the executable to `core/src/`.  Give it the name of the executable.  For example, if you want to add a new program called `atomsmasher`, then add the folder `core/src/atomsmasher'.
+1. Add a new folder for the executable to `core/src/`.  Give it the name of the executable.  For example, if you want to add a new program called `atomsmasher`, add the folder `core/src/atomsmasher` .
 
 2. Add the sources and headers to the appropriate folders.
 
-2.  Add a `Makemodule.am` file to the newly created directory.  `core/src/atomsmasher/Makemodule.am`.  It is just a plain text file with the `.am` extension, which is arbitrary.
+3.  Add a `Makemodule.am` file to the newly created directory; e.g. `core/src/atomsmasher/Makemodule.am` .  It is just a plain text file with the `.am` extension, which is arbitrary.
 
-3. Add contents to the `Makemodule.am` file.  First, .  Then, list 
+4. Add contents to the `Makemodule.am` file.
   1. Write a comment for what the file is.
-  2. *Add* the program to the list of executables called `bin_PROGRAMS` using `+=`; do not overwrite the variable holding the list of executables using `+`.
-  3. List the sources, including headers, for the executable in the canonicalized variable `program_name_SOURCES`.  Use full pathnames.
-  4. List the libraries it will link against, most particularly the Boost or MPI libraries, in the `programname_LDADD` variable.  Libraries such as the math library (`-lm`) are found and added automatically to the list and do not need to be added.  When configure searches for Boost and MPI, the libraries are not added to the global list of necessary libraries; instead, the programmer specifies that a particular library needs them.
-  5. Add necessary flags for the compiler to `programname_CXXFLAGS`.  This is NOT the place for things like `-std=C++11`, but rather programmatically determined things, such as `$(BOOST_CPPFLAGS)`.
-4.  
+  2. Add the program to the list of executables called `bin_PROGRAMS` using `+=`; do not overwrite the variable holding the list of executables using `+`.  For example `bin_PROGRAMS+=atomsmasher` .
+  3. List the sources, including headers, for the executable in the canonicalized variable `atomsmasher_SOURCES` .  Use full pathnames.
+  4. List the libraries it will link against, most particularly the Boost or MPI libraries, in the `atomsmasher_LDADD` variable.  Libraries such as the math library (`-lm`) are found and added automatically to the list and do not need to be added.  When configure searches for Boost and MPI, the libraries are not added to the global list of necessary libraries; instead, the programmer specifies that a particular library needs them.
+  5. Add necessary flags for the compiler to `atomsmasher_CXXFLAGS`.  This is NOT the place for things like `-std=C++11`, but rather programmatically determined things, such as `$(BOOST_CPPFLAGS)`.
+5. List the newly created `Makemodule.am` file in the master `core/Makefile.am`.  Add the line 
 
+    `include src/atomsmasher/Makemodule.am`
+
+    to `core/Makefile.am`.  Should go down with the other `include` statements.  Order shouldn't matter.
+
+6. Edit these instructions to include any steps which varied for you.
 
 Here's an example `Makemodule.am` file, for the `bertini2` executable:
-    #this is src/test/classes/Makemodule.am
+    
+    #this is src/bertini2/Makemodule.am  
+    # a comment describing the file
 
-    bin_PROGRAMS += bertini2
+    bin_PROGRAMS += bertini2 
+    # add the program to the list.  
+    # Must use += or you break the system
     
-    bertini2_SOURCES = src/bertini/bertini.cpp include/bertini.hpp
+    bertini2_SOURCES = src/bertini/bertini.cpp include/bertini.hpp 
+    # list the sources, whitespace separated.  
+    #Can continue on new lines by terminating previous line with \
     
     
     
-    bertini2_LDADD = $(BOOST_FILESYSTEM_LIB) $(BOOST_SYSTEM_LIB)  $(BOOST_CHRONO_LIB) $(BOOST_REGEX_LIB) $(BOOST_TIMER_LIB) $(MPI_CXXLDFLAGS) $(BOOST_UNIT_TEST_FRAMEWORK_LIB) $(BOOST_SERIALIZATION_LIB)
-    
+    bertini2_LDADD = $(BOOST_FILESYSTEM_LIB) $(BOOST_SYSTEM_LIB)  $(BOOST_CHRONO_LIB) $(BOOST_REGEX_LIB) \
+        $(BOOST_TIMER_LIB) $(MPI_CXXLDFLAGS) $(BOOST_UNIT_TEST_FRAMEWORK_LIB) $(BOOST_SERIALIZATION_LIB)
+    # list the libraries which do not automatically get added to the list of libraries for all executables.  
+    # Boost and MPI are not automatically added.
+
     bertini2_CXXFLAGS = $(BOOST_CPPFLAGS)
+    # add necessary compiler flags.  Probably only need Boost, but maybe another.  
+    # Not the place for things like -std=c++11
 
 
 
+
+
+That should be about it.  Enjoy.
 
 ---
 
@@ -133,4 +152,3 @@ Here is a guide on how to prepare to build the documentation on your computer.  
 7. Inspect the generated documentation, which should show up at `b2/core/doc/generated_documentation/doc.bertini/`.   The root is named, of course, `index.html`. 
 
 8. Update this set of instructions if your setup process varied. 
-
