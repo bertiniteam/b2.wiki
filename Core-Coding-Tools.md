@@ -1,6 +1,5 @@
-##Coding tools for b2 development
 
-b2 is being written in C++ and python, making use of a variety of libraries.  These are described below, along with other tools useful or necessary for development.
+Bertini2 is being written in C++ and Python, making use of a variety of libraries.  These are described below, along with other tools useful or necessary for development.
 
 ### C++
 c++11 being the minimal standard, and desiring to make use of at least one c++14 feature (make_unique)
