@@ -1,40 +1,51 @@
 ##Bertini 2.0 users' guide
 
-We are at the very beginning of the development of Bertini 2.0.  There is currently nothing to use, so no users, so no users' guide!
+We are at the beginning of the development of Bertini 2.0.  There is currently nothing to use, so no users, so no users' guide!
 
 For now, please consider [Bertini 1.x](http://bertini.nd.edu) but check back soon....
 
-##Building the computational code
+Some light notes on the future and current state of Bertini2 are below.
+
+##Bertini2 Structure
+
+Bertini2 is being rewritten with extensibility and integration in mind.  To this end, the program will consist of two parts: an interactive system written from Python, and a computational core written mainly in C++.  This paradigm have several important traits:
+
+- The core will be standalone and non-interactive, ensuring that it can continue to run on queued systems, in which all input from the console (think `std::cin`) is ignored, and the program simple takes empty input everywhere.  Bertini 1.x currently has several interactive modes, which are inaccessible if the program is called in a queue.  Moving this interactivity to a Python front end ensures that these modes are available even on a supercomputer.
+- The core will be scriptable.  By using Python as the front end, all algorithms will be callable from Python scripts.  Hence, Bertini2 input will be in that form -- a `.py` file.  Legacy Bertini Classic input files will continue to be supported, but future algorithm implementation may not be supported.  We guarantee all current functionality from Bertini1 will remain.
+- All algorithms will be available without user wrappers or layers of indirection.  As a consequence of integrating with Python, Bertiniteam itself will provide the necessary Python layer, exposing classes and methods to Python.  This will remove a considerable barrier to entry for many users.  The major burden becomes one of learning Python.
+- An interactive front end will be available for free, and will be open source.  No expensive software required.
+
+##Building the current state of the non-interactive computational core
 
 As a user, skip to step 2.  as a developer, to compile this project, you need to
 
 1) Regenerate the configure script, and some other m4 macros, etc, so that the build system is complete.  This requires the autotools, modern versions.  The command for this is
 
-autoreconf -vfi
+    autoreconf -vfi
 
-The -vfi flags are for (v)erbose, (f)orce, and (i)nstall.  If this step fails, you almost certainly have outdated autotools software, most namely automake, autoconf, and libtool.  Update your tools as necessary.
+The `-vfi` flags are for `(v)`erbose, `(f)`orce, and `(i)`nstall.  If this step fails, you almost certainly have outdated autotools software, most namely `automake`, `autoconf`, and `libtool`.  Update your tools as necessary.
 
 On Linux machines, you may have to run the command
 
-libttoolize
+    libttoolize
 
-in order to get autoreconf to work.
+in order to get `autoreconf` to work.
 
 --------------
 
 As a user, or maintainer, engage in the standard build process for any software built using the autotools.
 
-2) ./configure (with your options)
+2) `./configure` (with your options)
 
-3) make
+3) `make`
 
-Then, if you want to, you can run the test programs.  So far, there is one: b2_class_test.  It is built using the Boost.UnitTest library, and can produce a variety of output files, and be run in a variety of modes.  These options are not documented here.
+Then, if you want to, you can run the test programs.  So far, there is one: `b2_class_test`.  It is built using the `Boost.UnitTest` library, and can produce a variety of output files, and be run in a variety of modes.  These options are not documented here.
 
 -------------
 
-notes:
+notes for developers:
 
-If you add files to the project, or wish to add a compiled program, etc, you modify the b2/core/Makefile.am, and a b2/core/path/to/Makemodule.am file, or possibly create a Makemodule.am file at the correct location.  If you need help with this, please contact Daniel Brake danielthebrake@gmail.com
+If you add files to the project, or wish to add a compiled program, etc, you modify the `b2/core/Makefile.am`, and a `b2/core/path/to/Makemodule.am` file, or possibly create a `Makemodule.am file` at the correct location.  If you need help with this, please contact Daniel Brake `danielthebrake@gmail.com`
 
 Please do not commit autotools-built files to the repository, including the configure script, any file in the created b2/core/config/ folder, or the others.  There is a chance you may have to add a m4 macro or something, and this is ok.  Do what you need, but commit only the source files, not generated files.
 
