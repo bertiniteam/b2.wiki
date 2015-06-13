@@ -1,4 +1,4 @@
-##[[b2 front page|Home]]
+##[[Bertini2 Front Page|Home]]
 
 ##[[Users' guide|guide]]
 
