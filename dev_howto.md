@@ -1,8 +1,17 @@
 ### Contents ###
+* [using git](#using-git)
 * [add source files](#add-a-source-file)
 * [add new built executable](#add-a-new-executable)
 * [testing](#getting-started-with-testing)
 * [documentation](#compiling-the-b2-core-documentation)
+
+---
+
+### Using Git
+
+Git is our version control system, with the main project hosted by the fictitious user bertiniteam at [github.com/bertiniteam/b2](https://github.com/bertiniteam/b2).
+
+Developers for Bertini2 are expected to become familiar with the branchy git version control tool.  An excellent post describing a superior method for git use technique can be found [here at nvie.com](http://nvie.com/posts/a-successful-git-branching-model/).  
 
 ---
 
