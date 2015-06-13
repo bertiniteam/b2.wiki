@@ -7,8 +7,8 @@
 - [[Coding tools|code_tools]]
 - [[Developer guidelines|dev_guidelines]]
 - [[Developer how-to's|dev_howto]]
-- [[Class planning|classes]]
+- [[Class planning|Core Classes]]
 - [[Milestones|milestones]]
-- [[Miscellaneous|misc]]
+- [[Miscellaneous|Miscellaneous]]
 
 ##[Bertini 1.x webpage](http://bertini.nd.edu)
