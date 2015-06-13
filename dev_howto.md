@@ -23,7 +23,7 @@ So you want to add a new source or header file to an executable which is built b
 
 2. Find the `programname_SOURCES` variable in the `Makemodule.am` file.
 
-3. Add the full path, relative to `core/`, to the list.
+3. Add the **full path**, relative to `core/`, to the list.
 
 4. Test compile.  `make`.  It should re-run `./configure` automatically, as you have changed included files.  If not, then you may need to rerun `./configure` with your options prior to `make`.
 
