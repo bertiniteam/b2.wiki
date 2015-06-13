@@ -31,8 +31,6 @@ On Linux machines, you may have to run the command
 
 in order to get `autoreconf` to work.
 
---------------
-
 As a user, or maintainer, engage in the standard build process for any software built using the autotools.
 
 2) `./configure` (with your options)
