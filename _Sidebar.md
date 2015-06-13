@@ -4,7 +4,7 @@
 
 ##Developer resources
 - [[Planning tools|Planning tools]]
-- [[Coding tools|code_tools]]
+- [[Core Coding tools|Core Coding Tools]]
 - [[Developer guidelines|Developer Guidelines]]
 - [[Developer how-to's|Developer Howtos]]
 - [[Class planning|Core Classes]]
