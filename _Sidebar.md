@@ -1,4 +1,4 @@
-##[[Bertini2 Front Page|Home]]
+##[[Bertini2 Wiki Front Page|Home]]
 
 ##[[Users' guide|Users Guide]]
 
