@@ -7,3 +7,5 @@ So, if one creates a variable `x` at `default precision` 50, x will have precisi
 Setting a previously instantiated variable will use the precision of the right hand side.  So, since `y` already exists, even though it is currently precision 30, x is precision 50, so `y = x;` will change `y`'s precision to 50 to match, and y really is x.
 
 So, there are some things you need to pay attention to with respect to object lifetime and precision. 
+
+For more information about mixing precisions of objects using Boost.Multiprecision, please see [the documentation](http://www.boost.org/doc/libs/1_58_0/libs/multiprecision/doc/html/boost_multiprecision/tut/mixed.html).
