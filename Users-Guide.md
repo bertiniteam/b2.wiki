@@ -29,7 +29,7 @@ On Linux machines, you may have to run the command
 
     libttoolize
 
-in order to get `autoreconf` to work.
+in order to get `autoreconf` to work.  This is notably true if you see `error: possibly undefined macro: AC_ENABLE_STATIC` during `autoreconf`.
 
 As a user, or maintainer, engage in the standard build process for any software built using the autotools.
 
