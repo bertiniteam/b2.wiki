@@ -20,7 +20,7 @@ Bertini2 is being rewritten with extensibility and integration in mind.  To this
 Bertini2 depends on several libraries, available under their respective licenses.  Install them using your operating system's package manager.  On OSX, the author recommends Homebrew.
 
 - Eigen (version 3 or later)
-- Boost (version 1.58 or later), including Boost.Python if you wish to build the Python bindings.
+- Boost (version 1.58 or later), including Boost.Python if you wish to build the Python bindings (not in the official repo yet).
 
 You also need these tools to build:
 
