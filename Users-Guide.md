@@ -15,6 +15,22 @@ Bertini2 is being rewritten with extensibility and integration in mind.  To this
 - All algorithms will be available without user wrappers or layers of indirection.  As a consequence of integrating with Python, Bertiniteam itself will provide the necessary Python layer, exposing classes and methods to Python.  This will remove a considerable barrier to entry for many users.  The major burden becomes one of learning Python.
 - An interactive front end will be available for free, and will be open source.  No expensive software required.
 
+##Software dependencies
+
+Bertini2 depends on several libraries, available under their respective licenses.  Install them using your operating system's package manager.  On OSX, the author recommends Homebrew.
+
+- Eigen (version 3 or later)
+- Boost (version 1.58 or later), including Boost.Python if you wish to build the Python bindings.
+
+You also need these tools to build:
+
+- Libtool
+- Automake
+- Autoconf
+
+Install these prior to building, using the directions below.
+
+
 ##Building the current state of the non-interactive computational core
 
 As a user, skip to step 2.  as a developer, to compile this project, you need to
