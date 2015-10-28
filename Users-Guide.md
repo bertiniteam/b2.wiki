@@ -30,7 +30,7 @@ You also need these tools to build:
 - Automake
 - Autoconf
 
-Install these prior to building, using the directions below.
+Install these prior to building.
 
 
 ##Building the current state of the non-interactive computational core
