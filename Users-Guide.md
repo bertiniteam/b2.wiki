@@ -22,6 +22,8 @@ Bertini2 depends on several libraries, available under their respective licenses
 - Eigen (version 3 or later)
 - Boost (version 1.58 or later), including Boost.Python if you wish to build the Python bindings (not in the official repo yet).
 
+The above libraries should be built with a compiler which can use the C++14 standard.  Recent GCC and Clang both support C++14.  Use the same compiler to build Bertini2.
+
 You also need these tools to build:
 
 - Libtool
