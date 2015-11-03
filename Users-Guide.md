@@ -66,3 +66,9 @@ If you add files to the project, or wish to add a compiled program, etc, you mod
 Please do not commit autotools-built files to the repository, including the configure script, any file in the created b2/core/config/ folder, or the others.  There is a chance you may have to add a m4 macro or something, and this is ok.  Do what you need, but commit only the source files, not generated files.
 
 Please maintain this file by editing it as necessary.
+
+
+## Notes on Ubuntu installation
+
+You must have a compiler compatible with C++14 installed.  For installation of gcc-4.9, see [this link](https://askubuntu.com/questions/466651/how-do-i-use-the-latest-gcc-4-9-on-ubuntu-14-04).
+
