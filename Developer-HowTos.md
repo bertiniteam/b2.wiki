@@ -2,7 +2,7 @@
 * [Using Git](#using-git)
 * [Add a source file](#add-a-source-file)
 * [Add a new executable](#add-a-new-executable)
-* [Getting started with Jenkins-automated testing](#getting-started-with-Jenkins-automated-testing)
+* [Getting started with Jenkins automated testing](#getting-started-with-Jenkins-automated-testing)
 * [Compiling the b2 core documentation](#compiling-the-b2-core-documentation)
 
 ---
@@ -93,7 +93,7 @@ That should be about it.  Enjoy.
 
 ---
 
-### Getting started with Jenkins-automated testing ###
+### Getting started with Jenkins automated testing ###
 
 The development pattern for B2 includes Unit Testing, frequent Git commits, automated building, and so on.   We suggest you use [Jenkins](http://jenkins-ci.org/) to help automate the code-commit-build-test-report pattern. To be set up to develop, you need some tools.  This will guide you through the process.  If during the process, you encounter difficulty or this guide is lacking, please modify this guide as you see fit.
 
