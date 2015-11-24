@@ -1,9 +1,9 @@
 ### Contents ###
-* [using git](#using-git)
-* [add source files](#add-a-source-file)
-* [add new built executable](#add-a-new-executable)
-* [testing](#getting-started-with-testing)
-* [documentation](#compiling-the-b2-core-documentation)
+* [Using Git](#using-git)
+* [Add a source file](#add-a-source-file)
+* [Add a new executable](#add-a-new-executable)
+* [Getting started with Jenkins-automated testing](#getting-started-with-Jenkins-automated-testing)
+* [Compiling the b2 core documentation](#compiling-the-b2-core-documentation)
 
 ---
 
