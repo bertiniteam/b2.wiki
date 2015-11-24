@@ -1,6 +1,6 @@
 # Introduction
 
-Bertini is software for numerical algebraic geometry, i.e., software for computing and using numerical approximations of solutions of polynomial systems.  b2 (Bertini 2.x) is our nickname for the redevelopment of [classic Bertini (1.x)](http://bertini.nd.edu).
+Bertini is software for numerical algebraic geometry, i.e., software for computing and using numerical approximations of solutions of polynomial systems.  Bertini 2 is the redevelopment of [classic Bertini (1)](http://bertini.nd.edu).
 
 #Purpose for redevelopment
 
