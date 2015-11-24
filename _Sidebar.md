@@ -11,4 +11,4 @@
 - [[Milestones|milestones]]
 - [[Miscellaneous|Miscellaneous]]
 
-##[Bertini 1.x webpage](http://bertini.nd.edu)
+##[Bertini 1 webpage](http://bertini.nd.edu)
