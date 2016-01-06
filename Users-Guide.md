@@ -55,8 +55,16 @@ As a user, or maintainer, engage in the standard build process for any software 
 
 3) `make`
 
-Then, if you want to, you can run the test programs.  So far, there is one: `b2_class_test`.  It is built using the `Boost.UnitTest` library, and can produce a variety of output files, and be run in a variety of modes.  These options are not documented here.
+Then, if you want to, you can run the test programs.  So far, in various branches of development, there are:
 
+* `b2_class_test`
+* `classic_test`
+* `b2_timing_test`
+* `tracking_basics_test`
+
+They are built using the `Boost.UnitTest` library, and can produce a variety of output files, and be run in a variety of modes.  These options are not documented here.  Instead, consult the Boost.UnitTest documentation for instructions.
+
+To build them, just `make` them.  E.g., `make b2_class_test` or `make tracking_basics_test`.
 -------------
 
 notes for developers:
