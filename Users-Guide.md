@@ -64,7 +64,8 @@ Then, if you want to, you can run the test programs.  So far, in various branche
 
 They are built using the `Boost.UnitTest` library, and can produce a variety of output files, and be run in a variety of modes.  These options are not documented here.  Instead, consult the Boost.UnitTest documentation for instructions.
 
-To build them, just `make` them.  E.g., `make b2_class_test` or `make tracking_basics_test`.
+To build the test modules, just `make` them.  E.g., `make b2_class_test` or `make tracking_basics_test`.
+
 -------------
 
 notes for developers:
