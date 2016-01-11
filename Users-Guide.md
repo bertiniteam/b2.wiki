@@ -67,6 +67,7 @@ They are built using the `Boost.UnitTest` library, and can produce a variety of 
 To build the test modules, just `make` them.  E.g., `make b2_class_test` or `make tracking_basics_test`.
 
 The test modules are set up to be run as part of the traditional `make check` method.  To build and run all tests, simply `make check`.
+
 -------------
 
 ### Notes for developers:
