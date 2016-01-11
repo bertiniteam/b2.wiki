@@ -10,9 +10,12 @@ The NSF has kindly chosen to support this redevelopment through awards to Univer
 
 # Get involved
 
-A few central developers are currently working on core development, along with code reviewers and testers.  If you are interested in contributing to this project, please contact a member of the core development team - [Dan Bates](http://www.math.colostate.edu/~bates), [Dan Brake](http://danielthebrake.org), [Jon Hauenstein](http://www.nd.edu/~jhauenst), [Andrew Sommese](http://www.nd.edu/~sommese) or [Charles Wampler](http://www.nd.edu/~cwample1).
+A few central developers are currently working on core development, along with code reviewers and testers.  If you are interested in contributing to this project, please contact a member of the core development team - [Dan Bates](http://www.math.colostate.edu/~bates), [Daniel Brake](http://danielthebrake.org), [Jon Hauenstein](http://www.nd.edu/~jhauenst), [Andrew Sommese](http://www.nd.edu/~sommese) or [Charles Wampler](http://www.nd.edu/~cwample1).
 
-# Plan of action
+# Status
+
+### January 2016
+An adaptive multiple precision tracker has been implemented.  We can now track near singularities, and precision will adjust automatically.  A pull request has been issued to make this official code.  Furthermore, we have preliminary Python bindings, and the Power Series Endgame implemented.  Pull requests for these will follow shortly.
 
 ### September 2015
 A significant portion of the computational core has been implemented.  We can represent arbitrary polynomial, analytic, and non-analytic functions and systems in memory, and differentiate them.  We can also construct the TotalDegree start system for any polynomial system which has a single affine or homogeneous variable group.
