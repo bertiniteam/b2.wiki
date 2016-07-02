@@ -14,6 +14,11 @@ A few central developers are currently working on core development, along with c
 
 # Status
 
+### June 2016
+Working Python bindings for fixed, multiple, and adaptive endgames and trackers, for arbitrary systems, have been implemented.  Documentation is actively being improved, as is performance.  We need help testing the code!
+
+Next steps are to provide an executable with the library when compiling.  To this end, our team will write a `config` parser, set of output generators (I think this will be fun!  Spirit.Karma will be the generator library), and the main algorithms for Numerical Algebraic geometry.  The algorithms include a basic zero-dim solver, slicing and regeneration for the irreducible decomposition methods, and a user-specified homotopy.
+
 ### January 2016
 An adaptive multiple precision tracker has been implemented.  We can now track near singularities, and precision will adjust automatically.  A pull request has been issued to make this official code.  Furthermore, we have preliminary Python bindings, and the Power Series Endgame implemented.  Pull requests for these will follow shortly.
 
