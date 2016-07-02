@@ -1,68 +1,69 @@
 ##Bertini 2 users' guide
 
-We are at the beginning of the development of Bertini 2.
+We are partway through the development of Bertini 2.
 
-As a user, consider [Bertini 1.x](http://bertini.nd.edu) until Bertini 2 is further along...
+As a user, please consider [Bertini 1.x](http://bertini.nd.edu)...  and consider getting involved in Bertini2 as a tester!
 
 Some light notes on the future and current state of Bertini 2 are below.
 
 ##Bertini 2 Structure
 
-Bertini 2 is being rewritten with extensibility and integration in mind.  To this end, the program will consist of two parts: an interactive system written from Python, and a computational core written mainly in C++.  This paradigm have several important traits:
+Bertini 2 is written with extensibility and integration in mind.  To this end, the program consists of two parts: an interactive system written from Python, and a computational core library written mainly in C++.  The third major part, a command-line program consuming and producing files is incoming.  This paradigm have several important traits:
 
-- The core will be standalone and non-interactive, ensuring that it can continue to run on queued systems, in which all input from the console (think `std::cin`) is ignored, and the program simple takes empty input everywhere.  Bertini 1.x currently has several interactive modes, which are inaccessible if the program is called in a queue.  Moving this interactivity to a Python front end ensures that these modes are available even on a supercomputer.
-- The core will be scriptable.  By using Python as the front end, all algorithms will be callable from Python scripts.  Hence, Bertini 2 input will be in that form -- a `.py` file.  Legacy Bertini Classic input files will continue to be supported, but future algorithm implementation may not be supported.  We guarantee all current functionality from Bertini 1 will remain.
-- All algorithms will be available without user wrappers or layers of indirection.  As a consequence of integrating with Python, Bertiniteam itself will provide the necessary Python layer, exposing classes and methods to Python.  This will remove a considerable barrier to entry for many users.  The major burden becomes one of learning Python.
-- An interactive front end will be available for free, and will be open source.  No expensive software required.
+- The blackbox executable will be standalone and non-interactive, ensuring that it can continue to run on queued systems, in which all input from the console (think `std::cin`) is ignored and the program simple takes empty input everywhere.  Bertini 1.x currently has several interactive modes, which are inaccessible if the program is called in a queue.  Hence, we are moving this interactivity to a Python front end ensures that these modes are available even on a supercomputer, without awkward hacks.
+- The core will be scriptable.  By using Python as the front end, all algorithms will be callable from Python scripts.  Hence, an option for Bertini 2 input format will be a `.py` file.  Legacy Bertini Classic input files will continue to be fully supported, but future algorithm implementation is not guaranteed without moving to the new system.  We do guarantee all current functionality from Bertini 1 will be implemented and exposed.
+- All algorithms will be available with convenient user wrappers or layers of indirection.  As a consequence of integrating with Python, Bertini itself will provide the necessary Python layer, exposing classes and methods to Python.  This will remove a considerable barrier to entry for many users.  The major burden becomes one of learning Python, rather than template C++.
+- The interactive frontend is available for free, and is open source!  No expensive software required.
 
 ##Software dependencies
 
-Bertini 2 depends on several libraries, available under their respective licenses.  Install them using your operating system's package manager.  On OSX, the author recommends Homebrew.
+Bertini 2 depends on several C++ and C libraries, available under their respective licenses.  See the licenses folder in the repo.  Install these packages using your operating system's package manager if possible.  On OSX, the author recommends Homebrew.
 
-- Eigen (version 3 or later)
-- Boost (version 1.58 or later), including Boost.Python if you wish to build the Python bindings (not in the official repo yet).
+- Eigen (version 3.2.x works, but the upcoming beta 3.3 has a few issues).
+- Boost (version 1.58 or later, 1.61 or later for an important optimization), including Boost.Python if you wish to build the Python bindings (not in the official repo yet).  Be sure your Boost.Python is built against the same versions of Python and Boost you will be using.  I promise, this is important.  Version mismatches cause compilation problems.  
 
-The above libraries should be built with a compiler which can use the C++14 standard.  Recent GCC and Clang both support C++14.  Use the same compiler to build Bertini 2.
+Boost should be built with a compiler which can use the C++14 standard.  Recent GCC (4.9.2 or later, 5 may require `-fpermissive`) and Clang both support C++14.  Use the same compiler from the libraries to build Bertini 2.
 
-You also need these tools to build:
+You also need recent versions of these tools to build:  
 
-- Libtool
-- Automake
-- Autoconf
+- Libtool -- I don't know
+- Automake -- 1.13
+- Autoconf -- 2.6.8
 
-Install these prior to building.
+You must install these prior to building.  Use your package manager.
 
 
 ##Building the current state of the non-interactive computational core
 
-As a developer, to compile this project, you need to
+Currently, to compile this project, you need to
 
-1) Regenerate the configure script, and some other m4 macros, etc, so that the build system is complete.  This requires the autotools, modern versions.  The command for this is
+1) Generate the `configure` script, some other m4 macros, etc, so that the build system is complete.  This requires the autotools, modern versions.  The command for this is
 
     autoreconf -vfi
 
 The `-vfi` flags are for `(v)`erbose, `(f)`orce, and `(i)`nstall.  If this step fails, you almost certainly have outdated autotools software, most namely `automake`, `autoconf`, and `libtool`.  Update your tools as necessary.
 
-On Linux machines, you may have to run the command
+On Linux machines, you probably have to run the command
 
     libttoolize
 
-in order to get `autoreconf` to work.  This is notably true if you see `error: possibly undefined macro: AC_ENABLE_STATIC` during `autoreconf`.
+in order to get `autoreconf` to work.  This is notably true if you see `error: possibly undefined macro: AC_ENABLE_STATIC` during `autoreconf`.  You only have to do this once, unless you delete your clone of the repo.
 
-As a user, or maintainer, engage in the standard build process for any software built using the autotools.
+Next, engage in the standard build process for any software built using the autotools.
 
-2) `./configure` (with your options)
+2) `./configure` (with your options).  One common options right now is `--disable-thread_local` for OSX Xcode 7 and before.  Another is `--disable-expression_templates`, used for versions of Boost 1.58-1.60, unless you patch according to the notes found [here](https://github.com/bertiniteam/b2/issues/30), my post from May 31 2016.  Sorry, these notes currently aren't the best; feel free to contribute some!
 
-3) `make`
+3) `make`  I strongly recommend you use parallel make, invoked as `make -j 8` if you want 8 threads (you do).
 
-Then, if you want to, you can run the test programs.  So far, in various branches of development, there are:
+4) If you want to, you can run the test programs.  So far, in various branches of development, there are:
 
 * `b2_class_test`
 * `classic_test`
 * `b2_timing_test`
 * `tracking_basics_test`
+* `endgames_test`
 
-They are built using the `Boost.UnitTest` library, and can produce a variety of output files, and be run in a variety of modes.  These options are not documented here.  Instead, consult the Boost.UnitTest documentation for instructions.
+They are built using the `Boost.UnitTest` library, and can produce a variety of output files, and be run in a variety of modes.  These options are not documented here.  Instead, consult the Boost.UnitTest documentation for instructions.  You can also invoke `--help` on the test exectubles.
 
 To build the test modules, just `make` them.  E.g., `make b2_class_test` or `make tracking_basics_test`.
 
