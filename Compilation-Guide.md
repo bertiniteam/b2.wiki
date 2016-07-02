@@ -1,4 +1,12 @@
-##Bertini 2 users' guide
+- [Wiki](https://github.com/bertiniteam/b2/wiki)
+- [Summary](#Summary)
+- [Structure](#Structure)
+- [Dependencies](#Dependencies)
+- [Compiling the core](#Compiling-the-core)
+- [Notes for developers](#Notes-for-developers)
+- [Notes on Ubuntu installation](#Notes-on-Ubuntu-installation)
+
+##Summary
 
 We are partway through the development of Bertini 2.
 
@@ -6,7 +14,7 @@ As a user, please consider [Bertini 1.x](http://bertini.nd.edu)...  and consider
 
 Some light notes on the future and current state of Bertini 2 are below.
 
-##Bertini 2 Structure
+##Structure
 
 Bertini 2 is written with extensibility and integration in mind.  To this end, the program consists of two parts: an interactive system written from Python, and a computational core library written mainly in C++.  The third major part, a command-line program consuming and producing files is incoming.  This paradigm have several important traits:
 
@@ -15,7 +23,7 @@ Bertini 2 is written with extensibility and integration in mind.  To this end, t
 - All algorithms will be available with convenient user wrappers or layers of indirection.  As a consequence of integrating with Python, Bertini itself will provide the necessary Python layer, exposing classes and methods to Python.  This will remove a considerable barrier to entry for many users.  The major burden becomes one of learning Python, rather than template C++.
 - The interactive frontend is available for free, and is open source!  No expensive software required.
 
-##Software dependencies
+##Dependencies
 
 Bertini 2 depends on several C++ and C libraries, available under their respective licenses.  See the licenses folder in the repo.  Install these packages using your operating system's package manager if possible.  On OSX, the author recommends Homebrew.
 
@@ -33,7 +41,7 @@ You also need recent versions of these tools to build:
 You must install these prior to building.  Use your package manager.
 
 
-##Building the current state of the non-interactive computational core
+##Compiling the core
 
 Currently, to compile this project, you need to
 
@@ -71,7 +79,7 @@ The test modules are set up to be run as part of the traditional `make check` me
 
 -------------
 
-### Notes for developers:
+## Notes for developers
 
 If you add files to the project, or wish to add a compiled program, etc, you modify the `b2/core/Makefile.am`, and a `b2/core/path/to/Makemodule.am` file, or possibly create a `Makemodule.am file` at the correct location.  If you need help with this, please contact Daniel Brake `danielthebrake@gmail.com`
 
