@@ -1,6 +1,6 @@
 ##[[Bertini2 Wiki|Home]]
 
-##[[Users' guide|Users Guide]]
+##[[Compilation guide|Compilation Guide]]
 
 ##Developer resources
 - [[Planning tools|Planning tools]]
