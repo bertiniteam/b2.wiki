@@ -10,7 +10,7 @@ The NSF has kindly chosen to support this redevelopment through awards to Univer
 
 # Get involved
 
-A few central developers are currently working on core development, along with code reviewers and testers.  If you are interested in contributing to this project, please contact a member of the core development team - [Dan Bates](http://www.math.colostate.edu/~bates), [Daniel Brake](http://danielthebrake.org), [Jon Hauenstein](http://www.nd.edu/~jhauenst), [Andrew Sommese](http://www.nd.edu/~sommese) or [Charles Wampler](http://www.nd.edu/~cwample1).
+A few central developers are currently working on core development, along with code reviewers and testers.  If you are interested in contributing to this project, please contact a member of the core development team - [Dan Bates](http://www.math.colostate.edu/~bates), [Daniel Brake](http://danielthebrake.org), [Jon Hauenstein](http://www.nd.edu/~jhauenst), [Andrew Sommese](http://www.nd.edu/~sommese), [Charles Wampler](http://www.nd.edu/~cwample1), or [Jacob Bond](http://www.math.purdue.edu/~bond13).
 
 # Status
 
