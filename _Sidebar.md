@@ -10,6 +10,7 @@
 - [[Class planning|Core Classes]]
 - [[Milestones|milestones]]
 - [[Miscellaneous|Miscellaneous]]
+- [[Variable precision data types|Variable precision data types]]
 
 ## [[Contributors|Contributors]]
 ---
