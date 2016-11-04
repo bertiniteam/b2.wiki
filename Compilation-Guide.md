@@ -59,23 +59,29 @@ in order to get `autoreconf` to work.  This is notably true if you see `error: p
 
 Next, engage in the standard build process for any software built using the autotools.
 
-2) `./configure` (with your options).  One common options right now is `--disable-thread_local` for OSX Xcode 7 and before.  Another is `--disable-expression_templates`, used for versions of Boost 1.58-1.60, unless you patch according to the notes found [here](https://github.com/bertiniteam/b2/issues/30), my post from May 31 2016.  Sorry, these notes currently aren't the best; feel free to contribute some!
+2) `./configure` (with your options).  
 
-3) `make`  I strongly recommend you use parallel make, invoked as `make -j 8` if you want 8 threads (you do).
+* One common options right now is `--disable-thread_local` for OSX Xcode 7 and before.  
+* Another is `--disable-expression_templates`, used for versions of Boost 1.58-1.60, unless you patch according to the notes found [here](https://github.com/bertiniteam/b2/issues/30), my post from May 31 2016.  Sorry, these notes currently aren't the best; feel free to contribute some!
+* MacPorts users will probably want `CPPFLAGS="-I/opt/local/include" LDFLAGS="-L/opt/local/lib"`, since `/opt/local` isn't in the standard set of places to look for headers or libraries, and this is the default MacPorts location.
+
+3) `make`  I strongly recommend you use parallel make, invoked as `make -j 8` if you want 8 threads (you do).  Memory is heavily used due to templates, so if your system 'freezes', let it catch up, and run with fewer threads next time.  Or, get more RAM if you can.  
 
 4) If you want to, you can run the test programs.  So far, in various branches of development, there are:
 
 * `b2_class_test`
-* `classic_test`
+* `b2_classic_compatibility_test`
 * `b2_timing_test`
 * `tracking_basics_test`
 * `endgames_test`
+* `pool_test`
+* `settings_test`
 
 They are built using the `Boost.UnitTest` library, and can produce a variety of output files, and be run in a variety of modes.  These options are not documented here.  Instead, consult the Boost.UnitTest documentation for instructions.  You can also invoke `--help` on the test exectubles.
 
 To build the test modules, just `make` them.  E.g., `make b2_class_test` or `make tracking_basics_test`.
 
-The test modules are set up to be run as part of the traditional `make check` method.  To build and run all tests, simply `make check`.
+The test modules are set up to be run as part of the traditional `make check` method.  To build and run all tests, simply `make check`.  If you get failures, please let a dev know.
 
 -------------
 
