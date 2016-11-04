@@ -1,8 +1,22 @@
-# Core bteam
+all lists in alphabetic order
 
-# Principal coders
+# Core Bertini team
+
+- [Dan Bates](http://www.math.colostate.edu/~bates)
+- [Dani Brake](http://danielthebrake.org/)
+- [Jonathan Hauenstein](http://www.nd.edu/~jhauenst)
+- [Andrew Sommese](http://www.nd.edu/~sommese)
+- [Charles Wampler](http://www.nd.edu/~cwample1)
+
+# Principal coders for b2
+
+- [Dani Brake](http://danielthebrake.org/)
+- Jeb Collins
+- Tim Hodges
 
 # Other contributors
 
 - [Jacob Bond](http://www.math.purdue.edu/~bond13)
+- Brent Davis
+- Karleigh Cameron
 
