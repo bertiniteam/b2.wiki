@@ -1,4 +1,4 @@
-##[[Bertini2 Wiki|Home]]
+##[[Home|Home]]
 
 ##[[Compilation guide|Compilation Guide]]
 
