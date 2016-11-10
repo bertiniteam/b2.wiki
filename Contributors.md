@@ -3,12 +3,12 @@ please maintain all lists in alphabetic order
 # Core Bertini team
 
 - [Dan Bates](http://www.math.colostate.edu/~bates) :one:
-- [Dani Brake](http://danielthebrake.org/)
+- [Dani Brake](http://danielthebrake.org/) :two:
 - [Jonathan Hauenstein](http://www.nd.edu/~jhauenst) :one:
 - [Andrew Sommese](http://www.nd.edu/~sommese) :one:
 - [Charles Wampler](http://www.nd.edu/~cwample1) :one:
 
-:one:: Original BTeam member
+
 
 # Principal coders for b2
 
@@ -29,4 +29,7 @@ please maintain all lists in alphabetic order
 - [Brent Davis](http://www.math.colostate.edu/~davisb/)
 - [Alan Liddell](http://www3.nd.edu/~aliddel1/)
 
+--
 
+:one:: Original BTeam member.
+:two:: BTeam member as of Bertini2.
