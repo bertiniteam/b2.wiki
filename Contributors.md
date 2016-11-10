@@ -2,11 +2,13 @@ please maintain all lists in alphabetic order
 
 # Core Bertini team
 
-- [Dan Bates](http://www.math.colostate.edu/~bates)
+- [Dan Bates](http://www.math.colostate.edu/~bates) :one:
 - [Dani Brake](http://danielthebrake.org/)
-- [Jonathan Hauenstein](http://www.nd.edu/~jhauenst)
-- [Andrew Sommese](http://www.nd.edu/~sommese)
-- [Charles Wampler](http://www.nd.edu/~cwample1)
+- [Jonathan Hauenstein](http://www.nd.edu/~jhauenst) :one:
+- [Andrew Sommese](http://www.nd.edu/~sommese) :one:
+- [Charles Wampler](http://www.nd.edu/~cwample1) :one:
+
+:one:: Original BTeam member
 
 # Principal coders for b2
 
