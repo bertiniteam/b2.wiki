@@ -23,6 +23,7 @@ all lists in alphabetic order
 # Other contributors
 
 - [Jacob Bond](http://www.math.purdue.edu/~bond13)
-- [Brent Davis](http://www.math.colostate.edu/~davisb/)
 - [Karleigh Cameron](http://karleighcameron.weebly.com/)
+- [Brent Davis](http://www.math.colostate.edu/~davisb/)
+
 
