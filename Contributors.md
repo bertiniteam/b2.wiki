@@ -11,9 +11,12 @@ please maintain all lists in alphabetic order
 
 
 # Principal coders for b2
+Along with some of the ways they contribute.
 
 - [Dani Brake](http://danielthebrake.org/)
+    - overall structure
     - trackers
+    - parsers
     - PyBertini
 - [Jeb Collins](http://jbcolli2.wixsite.com/jeb-collins)
     - ODE predictors
