@@ -11,7 +11,7 @@ all lists in alphabetic order
 # Principal coders for b2
 
 - [Dani Brake](http://danielthebrake.org/)
-- Jeb Collins
+- [Jeb Collins](http://jbcolli2.wixsite.com/jeb-collins)
 - Tim Hodges
 
 # Other contributors
