@@ -11,8 +11,13 @@ all lists in alphabetic order
 # Principal coders for b2
 
 - [Dani Brake](http://danielthebrake.org/)
+    - core library
+    - PyBertini
 - [Jeb Collins](http://jbcolli2.wixsite.com/jeb-collins)
+    - ODE predictors
+    - parsers
 - Tim Hodges
+    - endgames
 
 # Other contributors
 
