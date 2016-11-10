@@ -1,4 +1,4 @@
-all lists in alphabetic order
+please maintain all lists in alphabetic order
 
 # Core Bertini team
 
