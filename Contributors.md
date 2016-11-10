@@ -25,5 +25,6 @@ all lists in alphabetic order
 - [Jacob Bond](http://www.math.purdue.edu/~bond13)
 - [Karleigh Cameron](http://karleighcameron.weebly.com/)
 - [Brent Davis](http://www.math.colostate.edu/~davisb/)
+- [Alan Liddell](http://www3.nd.edu/~aliddel1/)
 
 
