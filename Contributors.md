@@ -31,6 +31,7 @@ Along with some of the ways they contribute.
 - [Karleigh Cameron](http://karleighcameron.weebly.com/)
 - [Brent Davis](http://www.math.colostate.edu/~davisb/)
 - [Alan Liddell](http://www3.nd.edu/~aliddel1/)
+- [Charles Tapley Hoyt](http://cthoyt.com)
 
 --
 
