@@ -6,6 +6,10 @@ Bertini development is open to all, but there is an extensive review process for
 
 b2 code is expected to conform to the [Google's C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.html). 
 
+### Numeric types
+
+Thresholds should be doubles.
+
 ### Documentation expectations
 
 b2 code is expected to be thoroughly documented, in a manner consistent with the use of [Doxygen](http://www.stack.nl/~dimitri/doxygen/).  Developers should first plan and write Doxygen-compatible comments then fill in code in such a way that a reviewer can easily infer the purpose of each portion of the code.  Code that cannot be easily understood by a reviewer will not be accepted.
