@@ -16,7 +16,7 @@ We wanted to be able to produce polynomials (and other evaluable objects) in C++
 
 We have explicitly disallowed the use of double-precision numbers as best as we can in the construction of systems.  Doubles converted to high-precision numbers yield noise at the end of the result.  Hence, results are less predictable than construction from strings, or the direct representation of numbers using operators or rationals.  
 
-That is, seek to use `mpq_rational(29/3)` rather than `29/3` (which truncates due to integer arithmetic), or `9.66666666666666666` which will be about within 16 digits of the number 29/3, but if you are tracking in higher precision, will be an incorrect representation of the number.
+That is, seek to use `mpq_rational(29/3)` rather than `29/3` (which truncates due to integer arithmetic), or `9.66666666666666666` which will be about within 16 digits of the number 29/3.  But consider this: if you are tracking in higher precision, will be an incorrect representation of the number, affecting your ability to solve the system you think you are solving.
 
 Use integers and rationals when you can, and floats if you must.  But avoid the use of doubles, particularly if you will be tracking in higher precision.  This is enforced by making the user work a little harder to construct systems from double-precision coefficients.
 
