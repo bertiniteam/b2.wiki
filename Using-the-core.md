@@ -22,4 +22,23 @@ Use integers and rationals when you can, and floats if you must.  But avoid the 
 
 ### The use of shared pointers as nodes
 
+Why did we use operator overloading on `std::shared_ptr<Node>`?  
+
+1. It was implementable
+2. It provides an easy to write syntax for generating the internal representation of your polynomial system
+3. It prevents one from having to do lots of initialization and clearing of data.  The trees are leak-free by design.
+4. It's in the standard.
+
+If the pointer chasing that happens during evaluation of systems becomes a problem, we will port the Straight Line Program code from Bertini1 into version 2, and write a little compiler to generate the SLP from the tree-based design.  
+
 ### The use of templates throughout the code
+
+One of the major problems of Bertini1 is that is is in C, causing the following issues (nonexhaustive list)
+
+* Code is duplicated for different numeric types
+* Operator overloading is a no-go
+* No classes, so lots of initialization and clearing
+
+Templates help solve the first problem.  About half of Bertini1 is duplicated code for double and multiple precision.  By factoring the differences between these types into traits, etc, we can have a single template which can be used with any numeric type.  This lets us also potentially drop in intermediate hardware types, or perhaps intervals.
+
+Perhaps there are too many templates in the code base.  If you feel so, consider submitting PR's removing some.  But Dani generally feels that the code is fairly readable, and compilation time is not unreasonable.
