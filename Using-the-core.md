@@ -1,7 +1,14 @@
-## Using Bertini2's C++ core as a library
+# Using Bertini2's core
+
+The core library for Bertini2 is in C++.  It makes use of C++14 features (and eventually C++17, so use a new compiler), templates, polymorphism, etc.  To use it, `#include` the files you need, and link to the compiled library.  
+
+### CMake
+
+It is easy to link to Bertini2 (subject to programmer's perception of easy).  We recommend using CMake to generate a Makefile for you.  Or the autotools, though they are falling behind CMake, IMHO.
 
 
-## Philosophical or arbitrary choices
+
+# Philosophical or arbitrary choices
 
 ### Constructing polynomial systems
 
