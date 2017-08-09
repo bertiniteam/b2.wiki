@@ -1,5 +1,7 @@
 ## [[Home|Home]]
 
+## [[Using the core|Using the core]]
+
 ## [[Compilation guide|Compilation Guide]]
 
 ## Developer resources
