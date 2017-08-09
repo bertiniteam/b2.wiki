@@ -1,8 +1,8 @@
-##[[Home|Home]]
+## [[Home|Home]]
 
-##[[Compilation guide|Compilation Guide]]
+## [[Compilation guide|Compilation Guide]]
 
-##Developer resources
+## Developer resources
 - [[Planning tools|Planning tools]]
 - [[Core Coding tools|Core Coding Tools]]
 - [[Developer guidelines|Developer Guidelines]]
