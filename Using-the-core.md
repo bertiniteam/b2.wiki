@@ -6,7 +6,31 @@ The core library for Bertini2 is in C++.  It makes use of C++14 features (and ev
 
 It is easy to link to Bertini2 (subject to programmer's perception of easy).  We recommend using CMake to generate a Makefile for you.  Or the autotools, though they are falling behind CMake, IMHO.
 
+### Cautions on mixing precisions
 
+Consider the following test case, which fails:
+
+    BOOST_AUTO_TEST_CASE(multiple_mpfr_by_double)
+    {
+    	DefaultPrecision(50);
+    	mpfr_float a("0.1");
+    	double factor = 0.1;
+    
+    	mpfr_float result = a*factor;
+    	mpfr_float expected("0.01");
+    
+    	BOOST_CHECK_CLOSE(expected, result, 1e-50);
+    }
+
+Here's the result:
+
+    error: in "super_fundamentals/multiple_mpfr_by_double": difference{5.55112e-17} 
+    between expected{0.01} and result{0.01} exceeds 1e-50%
+    *** 1 failure is detected in the test module "Bertini 2 Class Testing"
+
+That is, multiplication by a double pollutes the result with noise at about the level of epsilon for a double: 1e-16.  
+
+**Lesson**: don't mix arithmetic types.
 
 # Philosophical or arbitrary choices
 
