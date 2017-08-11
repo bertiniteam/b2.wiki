@@ -17,4 +17,4 @@
 ## [[Contributors|Contributors]]
 ---
 
-##[Bertini 1 webpage](http://bertini.nd.edu)
+## [Bertini 1 webpage](http://bertini.nd.edu)
