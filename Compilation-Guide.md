@@ -152,7 +152,7 @@ Please help us improve the compiling and installing process by giving feedback, 
 - [filing issues](https://github.com/bertiniteam/b2/issues) (**very strongly preferred**), or
 - email to a developer (address deliberately not given here...  Contact info at [the official wiki](https://github.com/bertiniteam/b2/wiki)).
 
-==
+===
 
 # Concluding notes for developers
 
