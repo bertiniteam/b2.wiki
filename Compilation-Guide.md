@@ -66,9 +66,10 @@ Please please **please use a package manager** for your installed libraries.  It
 
 1. A compiler capable of the C++14 extensions.  
   - Linux: **GCC 4.9.3** works well, but consumes a lot of memory.  I love Clang.
-  - Mac: Apple's Clang packaged with **XCode** works well.  If you are on a Mac, you also need the command-line tools, `xcode-select --install`.
-2. [Boost](http://www.boost.org/).  Minimum version is 1.58.  1.61 will let you compile using expression templates for multiple precision floating point real computations, a valuable optimization.   If you patch Boost.Multiprecision, you can enable them in earlier versions as well.  
-3. Boost Python, in case it didn't come with Boost.
+  - Mac: Apple's Clang packaged with **XCode** works well.  If you are on a Mac, you also need the command-line tools, `xcode-select --install`.  
+Consider using a newer version of GCC than 4.x.  Particularly, I would love to see people move to GCC 7 in anticipation of C++17, which I will freely use in Bertini2.
+2. [Boost](http://www.boost.org/).  Minimum version is 1.58.  Versions including and after 1.61 will let you compile using expression templates for multiple precision floating point real computations, a valuable optimization.   If you patch Boost.Multiprecision, you can enable them in earlier versions as well.  
+3. Boost Python, in case it didn't come with Boost.  For the love of all that is holy, please use a package manager.
 3. [Eigen](eigen.tuxfamily.org).  Minimum version is 3.2.X, where the minimum tested X is about 5. The beta of the upcoming version 3.3 currently builds successfully, too.
 4.  Current **GNU Autotools**.  You need `libtool`, `automake`, and `autoconf`.  The default versions of these on most platforms are insufficient, so go get them from your favorite package manager.  Building using `CMake` is not set up yet, but if you want to set it up for us, please contribute!  Here are recommended versions for the Autotools:
   - Libtool -- > 2.4.6 appears to be good to go.
@@ -77,7 +78,7 @@ Please please **please use a package manager** for your installed libraries.  It
 
 ### Notes on dependencies
 
-- **You must have a compiler compatible with C++14 installed**.  Recent GCC (4.9.2 or later, 5 may require `-fpermissive`) and Clang both support C++14.  For installation of gcc-4.9 on Ubuntu, see [this link](https://askubuntu.com/questions/466651/how-do-i-use-the-latest-gcc-4-9-on-ubuntu-14-04).  
+- **You must have a compiler compatible with C++14 installed**.  Recent GCC and Clang both support C++14.  For installation of gcc-4.9 on Ubuntu, see [this link](https://askubuntu.com/questions/466651/how-do-i-use-the-latest-gcc-4-9-on-ubuntu-14-04).  Again, consider using newer versions of compilers, to take advantage of recent optimization and extensions.
 
 # 1. Download
 
