@@ -70,7 +70,7 @@ Please please **please use a package manager** for your installed libraries.  It
 Consider using a newer version of GCC than 4.x.  Particularly, I would love to see people move to GCC 7 in anticipation of C++17, which I will freely use in Bertini2.
 2. [Boost](http://www.boost.org/).  Minimum version is 1.58.  Versions including and after 1.61 will let you compile using expression templates for multiple precision floating point real computations, a valuable optimization.   If you patch Boost.Multiprecision, you can enable them in earlier versions as well.  
 3. Boost Python, in case it didn't come with Boost.  For the love of all that is holy, please use a package manager.
-3. [Eigen](eigen.tuxfamily.org).  Minimum version is 3.2.X, where the minimum tested X is about 5. The beta of the upcoming version 3.3 currently builds successfully, too.
+3. [Eigen](eigen.tuxfamily.org).  Version 3.3.x includes some important improvements particularly on the correctness of real/complex type through SVD and a few other decompositions.  Minimum version is 3.2.X, where the minimum tested X is about 5.  Note that the LTS Ubuntu 14.04 Eigen dist is a *beta version* (3.2.92 as of this writing), and should not be used.  If this is no longer the case, please inform Dani Brake.
 4.  Current **GNU Autotools**.  You need `libtool`, `automake`, and `autoconf`.  The default versions of these on most platforms are insufficient, so go get them from your favorite package manager.  Building using `CMake` is not set up yet, but if you want to set it up for us, please contribute!  Here are recommended versions for the Autotools:
   - Libtool -- > 2.4.6 appears to be good to go.
   - Automake -- > 1.13
