@@ -39,10 +39,10 @@ Bertini 2 is written with extensibility and integration in mind.  To this end, B
 
 The third major part, a command-line program consuming and producing files is incoming.  
 
-This paradigm have several important traits:
+This paradigm has several important traits:
 
-- The blackbox executable will be standalone and non-interactive, ensuring that it can continue to run on queued systems, in which all input from the console (think `std::cin`) is ignored and the program simple takes empty input everywhere.  Bertini 1.x currently has several interactive modes, which are inaccessible if the program is called in a queue.  Hence, we are moving this interactivity to a Python front end ensures that these modes are available even on a supercomputer, without awkward hacks.
-- The core will be scriptable.  By using Python as the front end, all algorithms will be callable from Python scripts.  Hence, an option for Bertini 2 input format will be a `.py` file.  Legacy Bertini Classic input files will continue to be fully supported, but future algorithm implementation is not guaranteed without moving to the new system.  We do guarantee all current functionality from Bertini 1 will be implemented and exposed.
+- The blackbox executable is standalone and non-interactive, ensuring that it can continue to run on queued systems, in which all input from the console (think `std::cin`) is ignored and the program simple takes empty input everywhere.  Bertini 1.x currently has several interactive modes, which are inaccessible if the program is called in a queue.  Hence, we are moving this interactivity to a Python front end to ensure these modes are available even on a supercomputer, without awkward hacks.
+- The core is scriptable.  By using Python as the front end, all algorithms will be callable from Python scripts.  Hence, an option for Bertini 2 input format will be a `.py` file.  Legacy-style Bertini Classic input files will continue to be fully supported, but future algorithm implementations are not guaranteed to be available without moving to the new system.  We do guarantee all functionality from Bertini 1 will be implemented and exposed into every mode of Bertini 2.
 - All algorithms will be available with convenient user wrappers or layers of indirection.  As a consequence of integrating with Python, Bertini itself will provide the necessary Python layer, exposing classes and methods to Python.  This will remove a considerable barrier to entry for development of applications using Bertini2 for many users.  The major burden becomes one of learning Python, rather than template C++.  Of course, the cost will be in performance.
 
 The file structure divides the files into several parts, along these lines:
