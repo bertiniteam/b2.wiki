@@ -95,8 +95,8 @@ The core is the library against which other products will link.  Engage in the s
 
 1. Move to the core `cd b2/core`
 2. Configure to compile.  
-  1. Linux users, first `libtoolize`.  If libtoolize fails, either you're on Mac and don't have to, or don't have `libtool` installed.  The `-vfi` flags are for `(v)`erbose, `(f)`orce, and `(i)`nstall.  The `v` is optional.  You only have to do this once, unless you delete your clone of the repo.
-  2. All users `autoreconf -vfi` to generate the `./configure` script.  If this step fails, you almost certainly have outdated autotools software, most namely `automake`, `autoconf`, and `libtool`.  Update your tools as necessary.  This is notably true if you see `error: possibly undefined macro: AC_ENABLE_STATIC` during `autoreconf`.
+  1. Linux users, first `libtoolize`.  If libtoolize fails, either you're on Mac and don't have to, or don't have `libtool` installed.  You only have to do this once, unless you delete your clone of the repo.
+  2. All users `autoreconf -vfi` to generate the `./configure` script.  If this step fails, you almost certainly have outdated autotools software, most namely `automake`, `autoconf`, and `libtool`.  Update your tools as necessary.  This is notably true if you see `error: possibly undefined macro: AC_ENABLE_STATIC` during `autoreconf`.  The `-vfi` flags are for `(v)`erbose, `(f)`orce, and `(i)`nstall.  The `v` is optional.  
   3. Then `./configure --your-options`.  
 
 Useful configure options:
