@@ -16,11 +16,15 @@ Along with some of the ways they contribute.
 - [Dani Brake](http://danielthebrake.org/)
     - overall structure
     - trackers
+    - endgames
+    - nag algorithms
     - parsers
+    - function tree
     - PyBertini
 - [Jeb Collins](http://jbcolli2.wixsite.com/jeb-collins)
     - ODE predictors
     - parsers
+    - function tree
     - PyBertini
 - Tim Hodges
     - endgames
