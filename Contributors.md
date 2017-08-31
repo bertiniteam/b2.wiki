@@ -3,7 +3,7 @@ please maintain all lists in alphabetic order
 # Core Bertini team
 
 - [Dan Bates](http://www.math.colostate.edu/~bates) :one:
-- [Dani Brake](http://danielthebrake.org/) :two:
+- [Dani Brake](http://danibrake.org/) :two:
 - [Jonathan Hauenstein](http://www.nd.edu/~jhauenst) :one:
 - [Andrew Sommese](http://www.nd.edu/~sommese) :one:
 - [Charles Wampler](http://www.nd.edu/~cwample1) :one:
@@ -13,7 +13,7 @@ please maintain all lists in alphabetic order
 # Principal coders for b2
 Along with some of the ways they contribute.
 
-- [Dani Brake](http://danielthebrake.org/)
+- [Dani Brake](http://danibrake.org/)
     - overall structure
     - trackers
     - endgames
@@ -21,7 +21,7 @@ Along with some of the ways they contribute.
     - parsers
     - function tree
     - PyBertini
-- [Jeb Collins](http://jbcolli2.wixsite.com/jeb-collins)
+- [Jeb Collins](https://www.umw.edu/directory/employee/james-collins-jcollin2/)
     - ODE predictors
     - parsers
     - function tree
