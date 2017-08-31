@@ -109,15 +109,7 @@ Useful configure options:
 1. `make -j numthreads` -- Use of multiple threads is suggested, if you have enough memory.  GCC tends to use at least 1GB per thread while compiling Bertini2.  Four threads brings my Dell laptop to its knees. I can do at least six on my Mac with Clang, which can be around 250-500 MB per thread, depending on the file.  That said, that machine has 16GB ram.  Get more ram for your machine.
 2. `make check` -- Optional but helpful.  This compiles the test suites, runs them, and saves the results to log files.  Currently, several failing tests are present, so expect a few failures.
 
-So far, in various branches of development, there are:
-
-* `b2_class_test`
-* `b2_classic_compatibility_test`
-* `b2_timing_test`
-* `tracking_basics_test`
-* `endgames_test`
-* `pool_test`
-* `settings_test`
+The tests are listed in `b2/core/test/available-tests.txt`.
 
 They are built using the `Boost.UnitTest` library, and can produce a variety of output files, and be run in a variety of modes.  These options are not documented here.  Instead, consult the Boost.UnitTest documentation for instructions.  You can also invoke `--help` on the test exectubles.
 
