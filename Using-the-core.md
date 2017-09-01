@@ -6,7 +6,18 @@ The core library for Bertini2 is in C++.  It makes use of C++14 features (and ev
 
 It is easy to link to Bertini2 (subject to programmer's perception of easy).  We recommend using CMake to generate a Makefile for you.  Or the autotools, though they are falling behind CMake, IMHO.
 
-### Cautions on mixing precisions
+### On precision through arithmetic
+
+* One should strive to keep all numbers at the same precision for arithmetic to be most reliable.  
+* A number at a given precision, will stay at that precision until it is told to change.  
+This includes setting an existing number to another at different precision.  That is, `at_50 = at_70` will not change the precision of the lhs to 70 -- it remains 50.
+* New multiprecision numbers are made at the current `DefaultPrecision`.  
+* To change the precision of an `mpfr_float` or `bertini::complex ` aka `bertini::mpfr`, be all like `z.precision(70)`, or, `Precision(z, 70)`.  
+* Trying to change the precision of doubles throws.
+
+The test `precision_through_arithemetic` in `fundamentals_test.cpp` in `b2_class_test` verifies that these statements are true.
+
+### Cautions on mixing precisions - double & multiple
 
 Consider the following test case, which fails:
 
