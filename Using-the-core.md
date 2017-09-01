@@ -8,8 +8,6 @@ The core library for Bertini2 is in C++.  It makes use of C++14 features (and ev
 
 It is easy to link to Bertini2 (subject to programmer's perception of easy).  We recommend using CMake to generate a Makefile for you.  Or the autotools, though they are falling behind CMake, IMHO.
 
---
-
 ## Precision
 
 ### On precision through arithmetic
@@ -79,6 +77,8 @@ One of the major problems of Bertini1 is that is is in C, causing the following 
 * Code is duplicated for different numeric types
 * Operator overloading is a no-go
 * No classes, so lots of initialization and clearing
+
+That is, Bertini1 is great as a blackbox command line executable, but savage as a library.  
 
 Templates help solve the first problem.  About half of Bertini1 is duplicated code for double and multiple precision.  By factoring the differences between these types into traits, etc, we can have a single template which can be used with any numeric type.  This lets us also potentially drop in intermediate hardware types, or perhaps intervals.
 
