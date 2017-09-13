@@ -14,6 +14,9 @@ A few central developers are currently working on core development, along with c
 
 # Status
 
+### September 2017
+M-hom start system is incoming.  Performance is ... not so great.  Primary focus is improving performance.
+
 ### June 2016
 Working Python bindings for fixed, multiple, and adaptive endgames and trackers, for arbitrary systems, have been implemented.  Documentation is actively being improved, as is performance.  We need help testing the code!
 
