@@ -68,10 +68,12 @@ Please please **please use a package manager** for your installed libraries.  It
   - Linux: **GCC 4.9.3** works well, but consumes a lot of memory.  I love Clang.
   - Mac: Apple's Clang packaged with **XCode** works well.  If you are on a Mac, you also need the command-line tools, `xcode-select --install`.  
 Consider using a newer version of GCC than 4.9.  Particularly, I would love to see people move to GCC 7 in anticipation of C++17, which I will freely use in Bertini2.
-2. [Boost](http://www.boost.org/).  Preferred version is at least 1.62.  Minimum version is 1.58.  Versions including and after 1.61 will let you compile using expression templates for multiple precision floating point real computations, a valuable optimization.   If you patch Boost.Multiprecision, you can enable ET's in earlier versions as well.  
+2. [Boost](http://www.boost.org/).  Minimum version is at least 1.62.  Versions including and before 1.61 fail to compile because of missing `isnan` overloads.   Additionally, before 1.61 expression templates didn't work correctly without patching.  Use 1.62 or higher.  A minimum version increase will happen again when we introduce expression templates for complex's.  
+Ubuntu users: 16.04 LTS gives you 1.58 when you use `apt`.  This is insufficient, and you must either build Boost from source, or receive newer builds from another source.  This is beyond this wiki, but a quick google search will get you there.
 3. [Boost.Python](https://wiki.python.org/moin/boost.python/GettingStarted), in case it didn't come with Boost.  For the love of all that is holy, please use a package manager.  Keeping the Python lib in line with the Boost.Python lib can be a pain to do manually.
 3. [Eigen](eigen.tuxfamily.org).  Version 3.3.x includes some important improvements particularly on the correctness of real/complex type through SVD and a few other decompositions.  Minimum version is 3.2.X, where the minimum tested X is about 5.  Note that the LTS Ubuntu 14.04 Eigen dist is a *beta version* (3.2.92 as of this writing), and should not be used.  If this is no longer the case, please inform Dani Brake.
-4.  Current **GNU Autotools**.  You need `libtool`, `automake`, and `autoconf`.  The default versions of these on most platforms are insufficient, so go get them from your favorite package manager.  Building using `CMake` is not set up yet, but if you want to set it up for us, please contribute!  Here are recommended versions for the Autotools:
+4.  Current **GNU Autotools**.  You need `libtool`, `automake`, and `autoconf`.  The default versions of these on most platforms are insufficient, so go get them from your favorite package manager.  
+Building using `CMake` is not set up yet, but if you want to set it up for us, please contribute!  Here are recommended versions for the Autotools:
   - Libtool -- > 2.4.6 appears to be good to go.
   - Automake -- > 1.13
   - Autoconf -- > 2.6.8
