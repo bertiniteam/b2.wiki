@@ -76,7 +76,7 @@ Ubuntu users: 16.04 LTS gives you 1.58 when you use `apt`.  This is insufficient
 Building using `CMake` is not set up yet, but if you want to set it up for us, please contribute!  Here are recommended versions for the Autotools:
   - Libtool -- > 2.4.6 appears to be good to go.
   - Automake -- > 1.13
-  - Autoconf -- > 2.6.8
+  - Autoconf -- > 2.68
 
 ### Notes on dependencies
 
@@ -84,9 +84,11 @@ Building using `CMake` is not set up yet, but if you want to set it up for us, p
 
 # 1. Download
 
-Either clone (recursive if building python bindings) from [the official repo](https://github.com/bertiniteam/b2), or just download a tarball.
+Clone (recursive if building python bindings) from [the official repo](https://github.com/bertiniteam/b2).
 
 `git clone https://github.com/bertiniteam/b2 --recursive`
+
+I do not recommend downloading as a zip, for b2 or any git repo at all.
 
 # 2. Compile the core
 
