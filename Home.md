@@ -2,7 +2,7 @@
 
 Bertini is software for numerical algebraic geometry, i.e., software for computing and using numerical approximations of solutions of polynomial systems.  Bertini 2 is the redevelopment of [classic Bertini (1)](http://bertini.nd.edu).
 
-#Purpose for redevelopment
+# Purpose for redevelopment
 
 Bertini developed started around 2002, with the initial beta release in 2006.  As with virtually all code, Bertini outgrew its original scope and development plan.  Maintenance and extension have become increasingly difficult.  
 
@@ -13,6 +13,9 @@ The NSF has kindly chosen to support this redevelopment through awards to Univer
 A few central developers are currently working on core development, along with code reviewers and testers.  If you are interested in contributing to this project, please contact a member of the core development team - see the page of [contributors](https://github.com/bertiniteam/b2/wiki/Contributors).
 
 # Status
+
+### January 2018
+M-hom start system is incorporated -- thanks Jeb!  Major improvement to documentation over winter holiday 2017-2018.  Sphinx docset for PyBertini is available at [doc.bertini2.org/pybertini](https://doc.bertini2.org/pybertini).  Doxygen C++ core docset is available at [doc.bertini2.org/core](https://doc.bertini2.org/core).
 
 ### September 2017
 M-hom start system is incoming.  Performance is ... not so great.  Primary focus is improving performance.
