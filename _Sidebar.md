@@ -1,4 +1,4 @@
-## [[Home|Home]]
+## [[Bertini2|Home]]
 
 ## [[Using the core|Using the core]]
 
