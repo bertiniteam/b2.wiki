@@ -4,6 +4,7 @@
 
 ## [[Compilation guide|Compilation Guide]]
 
+## [[Compilation guide|Compilation Guide]]
 ## Developer resources
 - [[Planning tools|Planning tools]]
 - [[Core Coding tools|Core Coding Tools]]
