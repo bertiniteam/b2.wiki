@@ -20,7 +20,7 @@ Upon completing the coding of a feature (including a driver for testing the code
 
 Dan will assign one or more reviewers (a willing b2 developer, whose identity is known to the feature development team) to conduct a formal review of the code, with feedback coming back to the development team in a form to be specified soon (including comments on style, documentation, readability, whether the code achieves the desired level of functionality, appropriate use of existing b2 functions, and comprehensiveness of the chosen test cases).  It is anticipated that submissions will require multiple rounds of editing and resubmission, some of which may be conducted informally though the final review must be comprehensive and retained in a location to be determined soon.
 
-###Releases and maintenance
+### Releases and maintenance
 
 The core development team decides on the timing of releases, based on inclusion of various features or success in reaching various milestones.  All features in the dev branch of the code are candidates for inclusion in the release.  The core team will produce a release candidate version of the code, to be tested extensively before final release.  Once the core team is satisfied with the current status of the release candidate, it will be released.
 
