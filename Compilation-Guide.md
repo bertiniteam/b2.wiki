@@ -14,12 +14,12 @@
 # Summary
 
 1. Install a modern compiler.  Newest Xcode with command-line tools is good, as is GCC 4.9 and up.
-2. `$PACKAGE_MANAGER install automake autoconf libtool boost eigen boost-python`, `pip install numpy`
+2. `$PACKAGE_MANAGER install automake autoconf libtool boost eigen boost-python3`, `pip install numpy`
     - on Debian-family Linux distros (e.g., Ubuntu, Linux Mint), eigen goes by `libeigen3-dev`; if you want to use `apt` to install boost, you'll need to replace `boost` and `boost-python` with `libboost-all-dev` and `libboost-python-dev`, respectively
 3. `git clone https://github.com/bertiniteam/b2 --recursive`
 4. `cd b2/core`
 5. `autoreconf -fi && ./configure && make -j 8 && make -j 8 check && make install`, having preceded this with `libtoolize` on linux.
-6. `cd ../python && ./configure && make -j 4 && make install && python test/test_all.py`
+6. `cd ../python && ./configure && make -j 4 && make install && pip install --upgrade . && python test/test_all.py`
 7. Solve some polynomials, file an issue, update this wiki guide, tell a dev how it went, or dance naked.  
 8. Drink your favorite beverage with a friend.
 
