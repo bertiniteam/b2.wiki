@@ -13,7 +13,7 @@
 
 # Summary
 
-1. Install a modern compiler.  Newest Xcode with command-line tools is good, as is GCC 4.9 and up.
+1. Install a modern compiler.  Newest Xcode with command-line tools is good, as is GCC 4.9 and up.  For biggest profit, use the most modern compiler you can.
 2. `$PACKAGE_MANAGER install gmp mpfr automake autoconf libtool boost eigen boost-python3`, `pip3 install numpy`
     - on Debian-family Linux distros (e.g., Ubuntu, Linux Mint), eigen goes by `libeigen3-dev`; if you want to use `apt` to install boost, you'll need to replace `boost` and `boost-python` with `libboost-all-dev` and `libboost-python-dev`, respectively
 3. `git clone https://github.com/bertiniteam/b2 --recursive`
