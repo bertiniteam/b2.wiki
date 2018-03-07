@@ -19,7 +19,7 @@
 3. `git clone https://github.com/bertiniteam/b2 --recursive`
 4. `cd b2/core`
 5. `autoreconf -fi && ./configure && make -j 8 && make -j 8 check && make install`, having preceded this with `libtoolize` on linux.
-6. `cd ../python && ./configure && make -j 4 && make install && pip3 install --upgrade . && python test/test_all.py`
+6. `cd ../python && ./configure && make -j 4 && make install && pip3 install --upgrade . && python3 test/test_all.py`
 7. Solve some polynomials, file an issue, update this wiki guide, tell a dev how it went, or dance naked.  
 8. Drink your favorite beverage with a friend.
 
