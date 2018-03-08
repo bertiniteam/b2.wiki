@@ -65,12 +65,16 @@ Bertini 2 is written in modern C++, using no few libraries to help us developers
 Please please **please use a package manager** for your installed libraries.  It's there for a reason.  On MacOS, use [Homebrew](http://brew.sh/) or [MacPorts](https://www.macports.org/), both of which are tested.  On Ubuntu, you have `apt` to install and `aptitude` to search.  On other flavors, you have `yum`.  On Windows, there's [Chocolatey](https://chocolatey.org/), which is getting there but doesn't have everything Bertini2 needs.  Should you choose to install all your libraries from source, this is your deal.  Choose wisely.  [hint: The package manager is the wooden cup.]
 
 1. A compiler capable of the C++14 extensions.  
-  - Linux: **GCC 4.9.3** works well, but consumes a lot of memory.  I love Clang.
+  - Linux: **GCC 6** works well, but consumes a lot of memory.  I love Clang.
   - Mac: Apple's Clang packaged with **XCode** works well.  If you are on a Mac, you also need the command-line tools, `xcode-select --install`.  
 Consider using a newer version of GCC than 4.9.  Particularly, I would love to see people move to GCC 7 in anticipation of C++17, which I will freely use in Bertini2.
-2. [Boost](http://www.boost.org/).  Minimum version is at least 1.62.  Versions including and before 1.61 fail to compile because of missing `isnan` overloads.   Additionally, before 1.61 expression templates didn't work correctly without patching.  Use 1.62 or higher.  A minimum version increase will happen again when we introduce expression templates for complex's.  
-Ubuntu users: 16.04 LTS gives you 1.58 when you use `apt`.  This is insufficient, and you must either build Boost from source, or receive newer builds from another source.  This is beyond this wiki, but a quick google search will get you there.
-3. [Boost.Python](https://wiki.python.org/moin/boost.python/GettingStarted), in case it didn't come with Boost.  For the love of all that is holy, please use a package manager.  Keeping the Python lib in line with the Boost.Python lib can be a pain to do manually.
+2. [Boost](http://www.boost.org/).  **Minimum version is at least 1.65**, and `./configure` will fail if this requirement is not satisfied.  
+  * Versions before 1.65 fail to compile PyBertini, since Boost.Multiprecision is missing some hyperbolic trig functions.  
+  * Versions including and before 1.61 fail to compile because of missing `isnan` overloads.   
+  * Additionally, before 1.61 expression templates didn't work correctly without patching.  
+Use 1.65 or higher.  A minimum version increase will happen again when we introduce expression templates for complex's.  
+Ubuntu users: 16.04 LTS gives you 1.58 when you use `apt`.  This is insufficient, and you must either build Boost from source, or receive newer builds from another source.  This is beyond the scope of this wiki, but a quick google search will get you there.
+3. [Boost.Python](https://wiki.python.org/moin/boost.python/GettingStarted), in case it didn't come with Boost.  For the love of all that is holy, please use a package manager.  Keeping the Python lib in line with the Boost.Python lib can be a pain to do manually.  Make sure it is set up using Python3 -- Danielle does not test Python2.  Python2 dies in 2020.  Make the switch now.
 3. [Eigen](eigen.tuxfamily.org).  Version 3.3.x includes some important improvements particularly on the correctness of real/complex type through SVD and a few other decompositions.  Minimum version is 3.2.X, where the minimum tested X is about 5.  Note that the LTS Ubuntu 14.04 Eigen dist is a *beta version* (3.2.92 as of this writing), and should not be used.  If this is no longer the case, please inform Dani Brake.
 4.  Current **GNU Autotools**.  You need `libtool`, `automake`, and `autoconf`.  The default versions of these on most platforms are insufficient, so go get them from your favorite package manager.  
 Building using `CMake` is not set up yet, but if you want to set it up for us, please contribute!  Here are recommended versions for the Autotools:
@@ -140,8 +144,9 @@ If you did not clone recursively, you will likely see an error for missing Minie
 **Second, compile**.
 
 1. `make -j numthreads` -- Use of multiple threads is again suggested, if you have enough memory.  The Python bindings take even more memory than the core does, so if your computer struggled with the core, use fewer threads now.
-2. `make install` -- Install the bindings to wherever `./configure` determined the place for installed Python modules is.
-3. `cd test && python test_all.py` -- Optionally, run the tests.
+2. `make install` -- Install the raw Python-C++ bindings `_pybertini` to wherever `./configure` determined the place for installed Python modules is.
+3. `pip3 install --upgrade .` -- install the final wrapper layer for pybertini.
+4. `cd test && python test_all.py` -- Optionally, run the tests.
 
 The tests require NumPy, which you should install using your package manager.  `pip install numpy` should get you there.
 
