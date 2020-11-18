@@ -3,7 +3,7 @@ please maintain all lists in alphabetic order
 # Core Bertini team
 
 - [Dan Bates](http://www.math.colostate.edu/~bates) :one:
-- [Dani Brake](http://danibrake.org/) :two:
+- [Silviana Amethyst](http://silviana.org/) :two:
 - [Jonathan Hauenstein](http://www.nd.edu/~jhauenst) :one:
 - [Andrew Sommese](http://www.nd.edu/~sommese) :one:
 - [Charles Wampler](http://www.nd.edu/~cwample1) :one:
@@ -13,7 +13,7 @@ please maintain all lists in alphabetic order
 # Principal coders for b2
 Along with some of the ways they contribute.
 
-- [Dani Brake](http://danibrake.org/)
+- [Silviana Amethyst](http://silviana.org/)
     - overall structure
     - trackers
     - endgames
