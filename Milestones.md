@@ -1,10 +1,8 @@
 # Future
 
-###Soon:
-- track a path with an endgame
-
-# Ongoing
-- Continue to develop test suite.
+# Ongoing goals
+- Continue to develop test suites.
+- Implement SLP's for polynomial and derivative evaluation.
 
 ###Admin: 
 - Build cron job for daily testing on test suite.
@@ -17,11 +15,12 @@
 
 
 
-# Met
+# Met goals
 
 ### Goals
--Get Jenkins running
--Have number, vector, and matrix classes done (excluding matrix operations)
+- Track a path with an endgame
+- Get Jenkins running
+- Have number, vector, and matrix classes done (excluding matrix operations)
 - Have polynomial, system, homotopy classes done
 - Have basic matrix operations done
 - Be able to parse in a homotopy
