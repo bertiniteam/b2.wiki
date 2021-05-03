@@ -14,6 +14,13 @@ A few central developers are currently working on core development, along with c
 
 # Status
 
+### May 2021
+After major life changes, development on b2 has developed.  Boost.Multiprecision broke many things around version 1.68-1.71, and made the core run incorrectly.  See [issue 207](https://github.com/boostorg/multiprecision/issues/207) and [issue 308](https://github.com/boostorg/multiprecision/issues/308).  
+
+Recent work has made the core run more or less correctly again.  However, the Python bindings remain broken until mixed-type precision problems are corrected.  I'm waiting on [pull 318](https://github.com/boostorg/multiprecision/pull/318).
+
+In the meantime, this summer we're working on implementing Straight-Line Programs to improve the speed of polynomial system evaluation.  
+
 ### January 2018
 M-hom start system is incorporated -- thanks Jeb!  Major improvement to documentation over winter holiday 2017-2018.  Sphinx docset for PyBertini is available at [doc.bertini2.org/pybertini](https://doc.bertini2.org/pybertini).  Doxygen C++ core docset is available at [doc.bertini2.org/core](https://doc.bertini2.org/core).
 
