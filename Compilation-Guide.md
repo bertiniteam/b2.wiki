@@ -68,14 +68,15 @@ Please please **please use a package manager** for your installed libraries.  It
   - Linux: **GCC 6** works well, but consumes a lot of memory.  I love Clang.
   - Mac: Apple's Clang packaged with **XCode** works well.  If you are on a Mac, you also need the command-line tools, `xcode-select --install`.  
 Consider using a newer version of GCC than 4.9.  Particularly, I would love to see people move to GCC 7 in anticipation of C++17, which I will freely use in Bertini2.
-2. [Boost](http://www.boost.org/).  **Minimum version is at least 1.65**, and `./configure` will fail if this requirement is not satisfied.  
+2. [Boost](http://www.boost.org/).  **Minimum version is at least 1.71**, and `./configure` will fail if this requirement is not satisfied.  
+  * Versions before 1.71 are missing complex numbers in the Multiprecision library.
   * Versions before 1.65 fail to compile PyBertini, since Boost.Multiprecision is missing some hyperbolic trig functions.  
   * Versions including and before 1.61 fail to compile because of missing `isnan` overloads.   
   * Additionally, before 1.61 expression templates didn't work correctly without patching.  
-Use 1.65 or higher.  A minimum version increase will happen again when we introduce expression templates for complex's.  
-Ubuntu users: 16.04 LTS gives you 1.58 when you use `apt`.  This is insufficient, and you must either build Boost from source, or receive newer builds from another source.  This is beyond the scope of this wiki, but a quick google search will get you there.
-3. [Boost.Python](https://wiki.python.org/moin/boost.python/GettingStarted), in case it didn't come with Boost.  For the love of all that is holy, please use a package manager.  Keeping the Python lib in line with the Boost.Python lib can be a pain to do manually.  Make sure it is set up using Python3 -- Danielle does not test Python2.  Python2 dies in 2020.  Make the switch now.
-3. [Eigen](eigen.tuxfamily.org).  Version 3.3.x includes some important improvements particularly on the correctness of real/complex type through SVD and a few other decompositions.  Minimum version is 3.2.X, where the minimum tested X is about 5.  Note that the LTS Ubuntu 14.04 Eigen dist is a *beta version* (3.2.92 as of this writing), and should not be used.  If this is no longer the case, please inform Dani Brake.
+Use 1.71 or higher.  A minimum version increase will happen again when we introduce expression templates for complex's.  
+Ubuntu users: 20.04 LTS gives you 1.71 when you use `apt`.  
+3. [Boost.Python](https://wiki.python.org/moin/boost.python/GettingStarted), in case it didn't come with Boost.  For the love of all that is holy, please use a package manager.  Keeping the Python lib in line with the Boost.Python lib can be a pain to do manually.  Make sure it is set up using Python3 -- Silviana does not test Python2.  Python2 died in 2020.  Make the switch now.
+3. [Eigen](eigen.tuxfamily.org).  Version 3.3.x includes some important improvements particularly on the correctness of real/complex type through SVD and a few other decompositions.  Minimum version is 3.2.X, where the minimum tested X is about 5.  Note that the LTS Ubuntu 14.04 Eigen dist is a *beta version* (3.2.92 as of this writing), and should not be used.  If this is no longer the case, please inform Silviana.
 4.  Current **GNU Autotools**.  You need `libtool`, `automake`, and `autoconf`.  The default versions of these on most platforms are insufficient, so go get them from your favorite package manager.  
 Building using `CMake` is not set up yet, but if you want to set it up for us, please contribute!  Here are recommended versions for the Autotools:
   - Libtool -- > 2.4.6 appears to be good to go.
@@ -84,7 +85,7 @@ Building using `CMake` is not set up yet, but if you want to set it up for us, p
 
 ### Notes on dependencies
 
-- **You must have a compiler compatible with C++14 installed**.  Recent GCC and Clang both support C++14.  For installation of gcc-4.9 on Ubuntu, see [this link](https://askubuntu.com/questions/466651/how-do-i-use-the-latest-gcc-4-9-on-ubuntu-14-04).  Again, consider using newer versions of compilers, to take advantage of recent optimization and extensions.
+- **You must have a compiler compatible with C++14 installed**.  Recent GCC and Clang both support C++14.  Again, consider using newer versions of compilers, to take advantage of recent optimization and extensions.  All linked libraries must be compiled with the same compiler, of course.
 
 # 1. Download
 
@@ -109,18 +110,16 @@ The core is the library against which other products will link.  Engage in the s
 
 Useful configure options:
 
-- `--disable-thread_local`  Mac users may want to use this flag, because Apple's Clang did not implement this C++11 keyword until Fall 2016.  If your XCode install is at least as new as October 2016, you should be able to omit this flag.
 - `CPPFLAGS="-I/opt/local/include" LDFLAGS="-L/opt/local/lib"` MacPorts users will want these, probably, since `/opt/local` isn't in the standard set of places to look for headers or libraries, and this is the default MacPorts location.
-- `--disable-expression_templates`  Users who want to use Boost versions 1.56-1.60 will want to do this, unless you patch your Boost install.  Patching is easy, and involves only three modifications, and no re-compilation of Boost.  Patching notes are [here](https://github.com/bertiniteam/b2/issues/30), Dani's post from May 31, 2016.
-- `--disable-forbid_mixed_arithmetic`  We have disabled mixed arithmetic between doubles and mpfr's.  If you want to be able to multiple a double and a variable-precision number, disable this verboten interaction.  The double-negative in this option name is deliberate, since you should probably not do this, unless you like aggravating noise at about the 16th digit.
-- `--enable-unity_build`  Turn on unity-style building, better for a low-thread environment.  possible values `yes` and `no`.
+- `--enable-forbid_mixed_arithmetic`  You can disable mixed arithmetic between doubles and mpfr's.  If you want to forbid to multiple a double and a variable-precision number, enable this flag.  
+- `--enable-unity_build`  Turn on unity-style building, better for a low-thread environment.  possible values `yes` and `no`.  
 
 **Second, compile**.
 
-1. `make -j numthreads` -- Use of multiple threads is suggested, if you have enough memory.  GCC tends to use at least 1GB per thread while compiling Bertini2.  Four threads brings my Dell laptop to its knees. I can do at least six on my Mac with Clang, which can be around 250-500 MB per thread, depending on the file.  That said, that machine has 16GB ram.  Get more ram for your machine.
-2. `make check` -- Optional but helpful.  This compiles all test suites, runs them, and saves the results to log files.  I expect no failures.
+1. `make -j numthreads` -- Use of multiple threads is suggested, if you have enough memory.  GCC tends to use at least 1GB per thread while compiling Bertini2.  Get more ram for your machine if parallel compiling doesn't work well.
+2. `make check` -- Optional but helpful.  This compiles all test suites, runs them, and saves the results to log files.  With Boost 1.71-1.76, I expect two failures in `b2_class_test`.  These come from Boost.Multiprecision issues #207 and #308, which are not yet resolved as of 2021-05-03.
 
-The tests are listed in `b2/core/test/available-tests.txt`.
+The available test suites are listed in `b2/core/test/available-tests.txt`.
 
 They are built using the `Boost.UnitTest` library, and can produce a variety of output files, and be run in a variety of modes.  These options are not documented here.  Instead, consult the Boost.UnitTest documentation for instructions.  You can also invoke `--help` on the test exectubles.
 
@@ -130,7 +129,7 @@ The test modules are set up to be run as part of the traditional `make check` me
 
 3. `make install` -- Install the core to wherever you set prefix to be, typically `/usr/local`.
 
-This is about the end of compilation of the core.  No useful executable is currently offered, though we expect to have one completed soon (Spring 2018).
+This is about the end of compilation of the core.  No useful executable is currently offered (Spring 2021).
 
 # 3. Compile the Python bindings
 
@@ -160,7 +159,7 @@ Please help us improve the compiling and installing process by giving feedback, 
 
 # Concluding notes for developers
 
-If you add files to the project, or wish to add a compiled program, etc, you modify the `b2/core/Makefile.am`, and a `b2/core/path/to/Makemodule.am` file, or possibly create a `Makemodule.am file` at the correct location.  If you need help with this, please contact Dani Brake at `brakeda@uwec.edu`.
+If you add files to the project, or wish to add a compiled program, etc, you modify the `b2/core/Makefile.am`, and a `b2/core/path/to/Makemodule.am` file, or possibly create a `Makemodule.am file` at the correct location.  If you need help with this, please contact Silviana Amethyst.
 
 Please do not commit autotools-built files to the repository, including the configure script, any file in the created b2/core/config/ folder, or the others.  There is a chance you may have to add a m4 macro or something, and this is ok.  Do what you need, but commit only the source files, not generated files.
 
