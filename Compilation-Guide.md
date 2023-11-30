@@ -13,7 +13,7 @@
 
 # Summary
 
-1. Install a modern compiler.  Newest Xcode with command-line tools is good, as is GCC 4.9 and up.  For biggest profit, use the most modern compiler you can.
+1. Install a modern compiler.  Newest Xcode with command-line tools is good, as is GCC 8 and up.  For biggest profit, use the most modern compiler you can.
 2. `$PACKAGE_MANAGER install gmp mpfr automake autoconf libtool boost eigen boost-python3`, `pip3 install numpy`
     - on Debian-family Linux distros (e.g., Ubuntu, Linux Mint), eigen goes by `libeigen3-dev`; if you want to use `apt` to install boost, you'll need to replace `boost` and `boost-python` with `libboost-all-dev` and `libboost-python-dev`, respectively
 3. `git clone https://github.com/bertiniteam/b2 --recursive`
@@ -25,7 +25,7 @@
 
 # Disclaimer
 
-**Bertini 2 is in active development**.  **Interface continues to change**.  Although many of the core capabilities are present, performance needs some serious improvement, and there are probably issues.  That said, you can help us improve Bertini 2 if you try it out.  As of this time (2017.09.01), there is not yet a black box executable in the style of Bertini 1, although there is a parser for the INPUT section of Bertini input files.  It would not be hard for you to implement your own little black box.
+**Bertini 2 is in active development**.  **Interface continues to change**.  Although many of the core capabilities are present, performance needs some serious improvement, and there are probably issues.  That said, you can help us improve Bertini 2 if you try it out.  As of this time (Fall 2023), there is not yet a black box executable in the style of Bertini 1, although there is a parser for the INPUT section of Bertini input files.  It would not be hard for you to implement your own little black box.
 
 If you just want to sit down right now and solve some polynomials, please use [Bertini 1.x](http://bertini.nd.edu)...  and consider getting involved in Bertini2 as a tester!
 
@@ -65,16 +65,19 @@ Bertini 2 is written in modern C++, using no few libraries to help us developers
 Please please **please use a package manager** for your installed libraries.  It's there for a reason.  On MacOS, use [Homebrew](http://brew.sh/) or [MacPorts](https://www.macports.org/), both of which are tested.  On Ubuntu, you have `apt` to install and `aptitude` to search.  On other flavors, you have `yum`.  On Windows, there's [Chocolatey](https://chocolatey.org/), which is getting there but doesn't have everything Bertini2 needs.  Should you choose to install all your libraries from source, this is your deal.  Choose wisely.  [hint: The package manager is the wooden cup.]
 
 1. A compiler capable of the C++14 extensions.  
-  - Linux: **GCC 6** works well, but consumes a lot of memory.  I love Clang.
+  - Linux: **GCC 8** works well, but consumes a lot of memory.  I love Clang.
   - Mac: Apple's Clang packaged with **XCode** works well.  If you are on a Mac, you also need the command-line tools, `xcode-select --install`.  
-Consider using a newer version of GCC than 4.9.  Particularly, I would love to see people move to GCC 7 in anticipation of C++17, which I will freely use in Bertini2.
-2. [Boost](http://www.boost.org/).  **Minimum version is at least 1.71**, and `./configure` will fail if this requirement is not satisfied.  
+Consider using a newer version of GCC than 7.  Particularly, I use C++17 freely in Bertini2.
+
+2. [Boost](http://www.boost.org/).  **Minimum version is at least 1.83**, and `./configure` will fail if this requirement is not satisfied. 
+  * Versions before 1.83 have a bug on the variable precision options
+  * Versions before 1.77 are missing variable precision options 
   * Versions before 1.71 are missing complex numbers in the Multiprecision library.
-  * Versions before 1.65 fail to compile PyBertini, since Boost.Multiprecision is missing some hyperbolic trig functions.  
+  * Versions before 1.65 fail to compile PyBertini, since Boost.Multiprecision was missing some hyperbolic trig functions.  
   * Versions including and before 1.61 fail to compile because of missing `isnan` overloads.   
   * Additionally, before 1.61 expression templates didn't work correctly without patching.  
-Use 1.71 or higher.  A minimum version increase will happen again when we introduce expression templates for complex's.  
-Ubuntu users: 20.04 LTS gives you 1.71 when you use `apt`.  
+Use 1.83 or higher.  
+
 3. [Boost.Python](https://wiki.python.org/moin/boost.python/GettingStarted), in case it didn't come with Boost.  For the love of all that is holy, please use a package manager.  Keeping the Python lib in line with the Boost.Python lib can be a pain to do manually.  Make sure it is set up using Python3 -- Silviana does not test Python2.  Python2 died in 2020.  Make the switch now.
 3. [Eigen](eigen.tuxfamily.org).  Version 3.3.x includes some important improvements particularly on the correctness of real/complex type through SVD and a few other decompositions.  Minimum version is 3.2.X, where the minimum tested X is about 5.  Note that the LTS Ubuntu 14.04 Eigen dist is a *beta version* (3.2.92 as of this writing), and should not be used.  If this is no longer the case, please inform Silviana.
 4.  Current **GNU Autotools**.  You need `libtool`, `automake`, and `autoconf`.  The default versions of these on most platforms are insufficient, so go get them from your favorite package manager.  
@@ -111,13 +114,13 @@ The core is the library against which other products will link.  Engage in the s
 Useful configure options:
 
 - `CPPFLAGS="-I/opt/local/include" LDFLAGS="-L/opt/local/lib"` MacPorts users will want these, probably, since `/opt/local` isn't in the standard set of places to look for headers or libraries, and this is the default MacPorts location.
-- `--enable-forbid_mixed_arithmetic`  You can disable mixed arithmetic between doubles and mpfr's.  If you want to forbid to multiple a double and a variable-precision number, enable this flag.  
+- `--enable-forbid_mixed_arithmetic`  You can disable mixed arithmetic between doubles and mpfr's.  If you want to forbid to multiply a double and a variable-precision number, enable this flag.  
 - `--enable-unity_build`  Turn on unity-style building, better for a low-thread environment.  possible values `yes` and `no`.  
 
 **Second, compile**.
 
-1. `make -j numthreads` -- Use of multiple threads is suggested, if you have enough memory.  GCC tends to use at least 1GB per thread while compiling Bertini2.  Get more ram for your machine if parallel compiling doesn't work well.
-2. `make check` -- Optional but helpful.  This compiles all test suites, runs them, and saves the results to log files.  With Boost 1.71-1.76, I expect two failures in `b2_class_test`.  These come from Boost.Multiprecision issues #207 and #308, which are not yet resolved as of 2021-05-03.
+1. `make -j $NUMTHREADS` -- Use of multiple threads is suggested, if you have enough memory.  GCC tends to use at least 1GB per thread while compiling Bertini2.  Get more ram for your machine if parallel compiling doesn't work well.
+2. `make check` -- Optional but helpful.  This compiles all test suites, runs them, and saves the results to log files.  With Boost 1.77-1.82, I expect one failure in `b2_class_test`.  I hope all tests pass as of Boost 1.83.
 
 The available test suites are listed in `b2/core/test/available-tests.txt`.
 
@@ -129,7 +132,7 @@ The test modules are set up to be run as part of the traditional `make check` me
 
 3. `make install` -- Install the core to wherever you set prefix to be, typically `/usr/local`.
 
-This is about the end of compilation of the core.  No useful executable is currently offered (Spring 2021).
+This is about the end of compilation of the core.  No useful executable is currently offered (Fall 2023).
 
 # 3. Compile the Python bindings
 
@@ -138,8 +141,6 @@ Again, **first configure**.
 1. Move to the core `cd b2/python`
 2. Configure to compile.  Linux users, first `libtoolize`.  Then `autoreconf -fi` to generate the `./configure` script.  Finally `./configure --your-options`.  Remember that you can ask for `--help`.
 
-If you did not clone recursively, you will likely see an error for missing Minieigen files (particularly `minieigen/src/common.hpp`).  The error contains the command you should run to pick up this dependency, `git submodule update --init`.  This should clone Minieigen into `b2/python/minieigen`.
-
 **Second, compile**.
 
 1. `make -j numthreads` -- Use of multiple threads is again suggested, if you have enough memory.  The Python bindings take even more memory than the core does, so if your computer struggled with the core, use fewer threads now.
@@ -147,7 +148,7 @@ If you did not clone recursively, you will likely see an error for missing Minie
 3. `pip3 install --upgrade .` -- install the final wrapper layer for pybertini.
 4. `cd test && python test_all.py` -- Optionally, run the tests.
 
-The tests require NumPy, which you should install using your package manager.  `pip install numpy` should get you there.
+The tests require numpy, which you should install using your package manager.  `pip install numpy` should get you there.
 
 # 4. Provide feedback
 
