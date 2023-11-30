@@ -14,6 +14,18 @@ A few central developers are currently working on core development, along with c
 
 # Status
 
+### Summer 2023
+
+I was able to get pretty much all of the unit tests to pass!!!  For the first time since 2017!  I did a bunch of work while I was in Eindhoven for AG23.  There is still one failing unit test caused by a bug in Boost 1.82 (I believe fixed in 1.83).  
+
+I switched from `minieigen` to `eigenpy` for the Python bindings interfacing to Eigen.  I was able to get it all compiling, and I love the interoperability with `numpy`.  But, I'm getting memory layout crashes when passing a `numpy` array into functions provided by `pybertini`.  So there's something wrong with my alignment stuff.  
+
+I also succeeded in exposing the basic 0-dimensional solve to Python.  That was huge.
+
+Also, I enabled the use of straight-line-programs for polynomial system evaluation.  But, bertini2 is still much slower than Bertini 1.  I need to do some performance analysis to find and eliminate the bottle necks.
+
+The program still lacks a bunch of functionality, but it's much closer than it was before.
+
 ### May 2021
 After major life changes, development on b2 has developed.  Boost.Multiprecision broke many things around version 1.68-1.71, and made the core run incorrectly.  See [issue 207](https://github.com/boostorg/multiprecision/issues/207) and [issue 308](https://github.com/boostorg/multiprecision/issues/308).  
 
