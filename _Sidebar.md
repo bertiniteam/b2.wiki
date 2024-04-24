@@ -4,6 +4,8 @@
 
 ## [[Compilation guide Autotools|Compilation Guide Autotools]]
 
+## [[Compilation guide Cmake|Compilation Guide CMake]]
+
 ## [[Documentation|Documentation]]
 
 ## Developer resources
