@@ -1,0 +1,1 @@
+Write stuff here on how to compile with cmake
