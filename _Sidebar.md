@@ -2,7 +2,7 @@
 
 ## [[Using the core|Using the core]]
 
-## [[Compilation guide - Autotools|Compilation Guide - Autotools]]
+## [[Compilation guide Autotools|Compilation Guide Autotools]]
 
 ## [[Documentation|Documentation]]
 
