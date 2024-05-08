@@ -20,6 +20,8 @@ If you just want the core software for use with C++, you can stop here. If you w
 
 1. `cd ../../python`
 
+2. `conda install conda-forge::eigenpy`
+
 2. `mkdir build && cd build`
 
 3. `cmake .. -DCMAKE_PREFIX_PATH=$CONDA_PREFIX # The prefix is only necessary if built with cmake`
