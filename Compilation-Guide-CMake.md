@@ -28,6 +28,8 @@ If you just want the core software for use with C++, you can stop here. If you w
 
 4. `make install`
 
+    a. See note on previous make install step
+
 5. `cd ..`
 
 6. `pip install .`
