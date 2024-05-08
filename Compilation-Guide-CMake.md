@@ -14,7 +14,7 @@ These instructions assume you have cmake, a modern c compiler, Conda installed w
 
 5. `make install`
 
-    a. If your computer can handle the heat, try instead `make install -j x`, where x = a number dictating how much resources are dedicated towards compiling. A modern 32GB Ram laptop can comfortably run -j 4 =. 3 is a good starting point
+    a. If your computer can handle the heat, try instead `make install -j x`, where x = a number dictating how much resources are dedicated towards compiling. It makes compiling much faster. A modern 32GB Ram laptop can comfortably run -j 4 =. 3 is a good starting point
 
 If you just want the core software for use with C++, you can stop here. If you want to use Bertini2 with Python, keep going
 
