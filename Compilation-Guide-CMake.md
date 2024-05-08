@@ -1,4 +1,4 @@
-These instructions assume you have cmake, a modern c compiler, Conda installed with Conda set up and ready to go. B2 is developed on MacOS and Linux, these instructions have not been tested on Windows
+These instructions assume you have CMake, a modern C compiler, and Conda installed with Conda set up and ready to go. Bertini is developed on MacOS and Linux, these instructions have not been tested on Windows
 
 1. Use a package manager to install relevant packages. We recommend Conda because it has all of the packages with the right versions.
 
