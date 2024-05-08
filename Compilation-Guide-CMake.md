@@ -1,10 +1,10 @@
 These instructions assume you have CMake, a modern C compiler, and Conda installed with Conda set up and ready to go. Bertini is developed on MacOS and Linux, these instructions have not been tested on Windows
 
-1. Use a package manager to install relevant packages. We recommend Conda because it has all of the packages with the right versions.
+1. Use a package manager to install relevant packages. We recommend Conda because it has all of the packages in one spot with the right versions.
 
     a. With conda: `conda activate`, `conda install gmp mpfr automake autoconf libtool boost eigen conda-forge::libboost-python numpy`. Your system also needs the `build-essential` package, it is likely installed by default.
 
-    b. With another packager manager: `$PACKAGE_MANAGER install gmp mpfr automake autoconf libtool boost eigen boost-python3 build-essential`, `pip install numpy`
+    b. With another packager manager: `$PACKAGE_MANAGER install gmp mpfr automake autoconf libtool boost eigen boost-python3 build-essential`, `pip install numpy`. You will likely have to hunt for versioning issues and install methods inconsistencies if you choose this method. 
 
 2. `git clone https://github.com/bertiniteam/b2 && cd b2/core`
 
