@@ -2,9 +2,9 @@ These instructions assume you have cmake, a modern c compiler, Conda installed w
 
 1. Use a package manager to install relevant packages. We recommend Conda because it has all of the packages with the right versions.
 
-    a. With conda: `conda activate`, `conda install gmp mpfr automake autoconf libtool boost eigen conda-forge::libboost-python numpy`
+    a. With conda: `conda activate`, `conda install gmp mpfr automake autoconf libtool boost eigen conda-forge::libboost-python numpy build-essential`
 
-    b. With another packager manager: `$PACKAGE_MANAGER install gmp mpfr automake autoconf libtool boost eigen boost-python3`, `pip install numpy`
+    b. With another packager manager: `$PACKAGE_MANAGER install gmp mpfr automake autoconf libtool boost eigen boost-python3 build-essential`, `pip install numpy`
 
 2. `git clone https://github.com/bertiniteam/b2 && cd b2/core`
 
