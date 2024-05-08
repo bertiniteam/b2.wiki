@@ -33,3 +33,5 @@ If you just want the core software for use with C++, you can stop here. If you w
 5. `cd ..`
 
 6. `pip install .`
+
+7. Profit
