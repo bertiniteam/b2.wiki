@@ -14,6 +14,10 @@ A few central developers are currently working on core development, along with c
 
 # Status
 
+### Summer 2024
+
+A new build system is implemented, using `cmake`.  Huzzah.  Thanks to Jack Hagen (UWEC) for this work with me during academic year 2023-24. This should let me eliminate the autotools system, and I'll remove the unmaintained unity build as well.  The point of this was ultimately to latch into the Conda package manager, which we tried in Fall 2023 but found too difficult using the autotools build system.  Hopefully now we can make Conda happen.
+
 ### Summer 2023
 
 I was able to get pretty much all of the unit tests to pass!!!  For the first time since 2017!  I did a bunch of work while I was in Eindhoven for AG23.  There is still one failing unit test caused by a bug in Boost 1.82 (I believe fixed in 1.83).  
