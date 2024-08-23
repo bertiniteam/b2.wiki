@@ -6,7 +6,7 @@ The core library for Bertini2 is in C++.  It makes use of C++14 features (and ev
  
 ### CMake
 
-It is easy to link to Bertini2 (subject to programmer's perception of easy).  We recommend using [CMake](https://cmake.org/) to generate a Makefile for you.  Or the autotools, though they are falling behind CMake, IMHO.
+It is easy to link to Bertini2 (subject to programmer's perception of easy).  We recommend using [CMake](https://cmake.org/) to generate a Makefile for you. 
 
 ## Precision
 
