@@ -2,9 +2,7 @@
 
 ## [[Using the core|Using the core]]
 
-## [[Compilation guide Autotools|Compilation Guide Autotools]]
-
-## [[Compilation guide Cmake (Recomended)|Compilation Guide CMake]]
+## [[Compilation guide Cmake|Compilation Guide CMake]]
 
 ## [[Documentation|Documentation]]
 
