@@ -2,7 +2,7 @@
 
 ## [[Using the core|Using the core]]
 
-## [[Compilation guide Cmake|Compilation Guide]]
+## [[Compilation guide|Compilation Guide]]
 
 ## [[Documentation|Documentation]]
 
