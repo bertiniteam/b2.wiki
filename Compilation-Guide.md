@@ -1,3 +1,5 @@
+# Using Conda
+
 These instructions assume you have CMake, a modern C compiler, and Conda installed with Conda set up and ready to go. Bertini is developed on MacOS and Linux, these instructions have not been tested on Windows
 
 1. Use a package manager to install relevant packages. We recommend Conda because it has all of the packages in one spot with the right versions.
