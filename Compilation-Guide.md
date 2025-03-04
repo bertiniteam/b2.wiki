@@ -24,9 +24,9 @@ These instructions assume you have CMake, a modern C++ compiler.
 
 5. `make install`, or maybe `sudo make install` if needed.
 
-    a. If your computer can handle the heat, try instead `make install -j x`, where x = a number dictating how much resources are dedicated towards compiling. It makes compiling much faster. A modern 32GB Ram laptop can comfortably run -j 4 =. 3 is a good starting point
+    a. If your computer can handle the heat, try instead `make install -j x`, where x = a number dictating how much resources are dedicated towards compiling. It makes compiling much faster. A modern 32GB Ram laptop can comfortably run `-j 4`. `3` is a good starting point.  I use `8` on my M3 Macintosh.
 
-If you just want the core software for use with C++, you can stop here. If you want to use Bertini2 with Python, keep going
+If you just want the core software for use with C++, you can stop here. If you want to use Bertini2 with Python, keep going.
 
 # Build the compiled-from-C++ Python bindings
 
