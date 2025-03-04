@@ -1,12 +1,10 @@
-# Using Conda
-
 These instructions assume you have CMake, a modern C++ compiler. 
 * Bertini is developed on MacOS and Linux, these instructions have not been tested on Windows.  That's a work in progress.
 * We're working on pre-built wheels to eliminate this whole building from source thing, but it's a work in progress.
 
 ---
 
-# Install the compiled core.
+# Install dependencies, clone the repo
 
 1. Use a package manager to install relevant packages. 
     * We recommend Conda because it has all of the packages in one spot with the right versions.  
@@ -16,7 +14,9 @@ These instructions assume you have CMake, a modern C++ compiler.
 
     b. With another packager manager: `$PACKAGE_MANAGER install gmp mpfr cmake boost eigen boost-python3 build-essential`, `pip install numpy`.   If you're using `apt`, then you need the `*-dev` or `-dev-all` versions of some of these packages. 
 
-2. `git clone https://github.com/bertiniteam/b2`.  `cd b2`.
+2. Clone and move in.  `git clone https://github.com/bertiniteam/b2`, then `cd b2`.
+
+# Build and install the compiled core.
 
 3. `mkdir build && cd build`
 
@@ -30,20 +30,20 @@ If you just want the core software for use with C++, you can stop here. If you w
 
 # Build the compiled-from-C++ Python bindings
 
-1. `cd b2/python_bindings`
+6. `cd b2/python_bindings`
 
-2. `conda install conda-forge::eigenpy`
+7. `conda install conda-forge::eigenpy`
 
-2. `mkdir build && cd build`
+8. `mkdir build && cd build`
 
-3. `cmake ..`, again adding `-DCMAKE_PREFIX_PATH=$CONDA_PREFIX` if using Conda
+9. `cmake ..`, again adding `-DCMAKE_PREFIX_PATH=$CONDA_PREFIX` if using Conda
 
-4. `make install` or `sudo make install`
+10. `make install` or `sudo make install`
 
     a. See note on previous make install step for parallel building
 
 # Install the pure-Python part of the package.  Last step!
 
-5. `cd b2/python`
+11. `cd b2/python`
 
-6. `pip install .`
+12. `pip install .`
