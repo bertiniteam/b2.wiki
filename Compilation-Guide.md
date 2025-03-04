@@ -10,9 +10,9 @@ These instructions assume you have CMake, a modern C++ compiler.
     * We recommend Conda because it has all of the packages in one spot with the right versions.  
     * Homebrew on MacOS makes these things kinda easy, too.  
 
-    a. With conda: `conda activate`, `conda install gmp mpfr automake autoconf libtool boost eigen conda-forge::libboost-python numpy`. Your system also needs the `build-essential` package, it is likely installed by default.
+    a. With conda: `conda activate`, `conda install gmp mpfr mpc cmake boost eigen conda-forge::libboost-python numpy`. Your system also needs the `build-essential` package, it is likely installed by default.
 
-    b. With another packager manager: `$PACKAGE_MANAGER install gmp mpfr cmake boost eigen boost-python3 build-essential`, `pip install numpy`.   If you're using `apt`, then you need the `*-dev` or `-dev-all` versions of some of these packages. 
+    b. With another packager manager: `$PACKAGE_MANAGER install gmp mpfr mpc cmake boost eigen boost-python3 build-essential`, `pip install numpy`.   If you're using `apt`, then you need the `*-dev` or `-dev-all` versions of some of these packages. 
 
 2. Clone and move in.  `git clone https://github.com/bertiniteam/b2`, then `cd b2`.
 
@@ -32,7 +32,7 @@ If you just want the core software for use with C++, you can stop here. If you w
 
 6. `cd b2/python_bindings`
 
-7. `conda install conda-forge::eigenpy`
+7. Install `eigenpy`.  From Conda, `conda install conda-forge::eigenpy`.  From Homebrew, `brew install eigenpy`.  
 
 8. `mkdir build && cd build`
 
