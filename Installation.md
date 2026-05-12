@@ -72,3 +72,12 @@ Start by installing dependencies, cloning, making an environment, etc.
 11. `cd b2/python`
 
 12. `pip install .`
+
+## Development building with editable install
+
+With `pip install --no-build-isolation -e .`, instead of copying the `.so` to site-packages, Python is told to look in your local build directory. So the workflow becomes:
+
+1. `pip install --no-build-isolation -e .` — once, sets everything up, builds into bld
+2. Change C++ code
+3. cmake --build bld — recompile
+4. import bertini2 — picks up new `.so` immediately
