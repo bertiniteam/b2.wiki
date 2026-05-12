@@ -1,4 +1,8 @@
-# Ideal build process
+# Ideal install process
+
+Just install from pip.  `pip install bertini2`.  
+
+# Installing from source
 
 From top level after cloning, just 
 
