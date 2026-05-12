@@ -14,6 +14,10 @@ A few central developers are currently working on core development, along with c
 
 # Status
 
+### May 2026
+
+We're almost done with the steps to get Bertini 2 installable from PyPI, so you will be able to simply type `pip install bertini2` and get the package. It's been quite the ride.  HongKee Moon at MPI-CBG has been most helpful in this process.
+
 ### Summer 2024
 
 A new build system is implemented, using `cmake`.  Huzzah.  Thanks to Jack Hagen (UWEC) for this work with me during academic year 2023-24. This should let me eliminate the autotools system, and I'll remove the unmaintained unity build as well.  The point of this was ultimately to latch into the Conda package manager, which we tried in Fall 2023 but found too difficult using the autotools build system.  Hopefully now we can make Conda happen.
