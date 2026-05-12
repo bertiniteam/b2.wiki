@@ -2,7 +2,7 @@
 
 ## [[Using the core|Using the core]]
 
-## [[Compilation guide|Compilation Guide]]
+## [[Installation|Installation]]
 
 ## [[Documentation|Documentation]]
 
