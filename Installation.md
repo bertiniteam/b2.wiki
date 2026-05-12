@@ -27,24 +27,29 @@ These instructions assume you have CMake, a modern C++ compiler.
 ## Install dependencies, clone the repo
 
 1. Use a package manager to install relevant packages. 
-    * We recommend Conda because it has all of the packages in one spot with the right versions.  
-    * Homebrew on MacOS makes these things kinda easy, too.  
+    * We recommend Mamba or Micromamba because they have all of the packages in one spot with the right versions, and they're free  
+    * Homebrew on MacOS makes these things kinda easy, too. Using both Homebrew AND Mamba at the same time on MacOS is kinda tricky to get the environment variables right.  I suggest you choose one.
 
-    a. With conda: `conda activate`, `conda install gmp mpfr mpc cmake boost eigen conda-forge::libboost-python numpy`. Your system also needs the `build-essential` package, it is likely installed by default.
+    a. With mamba: `mamba create -n b2 && mamba activate b2`, `mamba install gmp mpfr mpc cmake boost eigen eigenpy libboost-python numpy`. Your system also needs the `build-essential` package, it is likely installed by default.
 
     b. With another packager manager: `$PACKAGE_MANAGER install gmp mpfr mpc cmake boost eigen boost-python3 build-essential`, `pip install numpy`.   If you're using `apt`, then you need the `*-dev` or `-dev-all` versions of some of these packages. 
 
 2. Clone and move in.  `git clone https://github.com/bertiniteam/b2`, then `cd b2`.
 
-## Build and install the compiled core.
+
+# Installing individual components
+
+Start by installing dependencies, cloning, making an environment, etc.
+
+## Build and install the compiled Core and Python bindings.
 
 3. `mkdir build && cd build`
 
-4. `cmake ..`, adding `-DCMAKE_PREFIX_PATH=$CONDA_PREFIX` if using Conda
+4. `cmake ..`, adding `-DCMAKE_PREFIX_PATH=$CONDA_PREFIX` if using Mamba/Micromamba/Conda.  If you want to also run the tests, add `-DENABLE_UNIT_TESTING=1`
 
 5. `make install`, or maybe `sudo make install` if needed.
 
-    a. If your computer can handle the heat, try instead `make install -j x`, where x = a number dictating how much resources are dedicated towards compiling. It makes compiling much faster. A modern 32GB Ram laptop can comfortably run `-j 4`. `3` is a good starting point.  I use `8` on my M3 Macintosh.
+    a. If your computer can handle the heat, try instead `make install -j x`, where x = a number dictating how much resources are dedicated towards compiling. It makes compiling much faster. A modern 32GB Ram laptop can comfortably run `-j 4`. `3` is a good starting point.  I use `12` on my M3 Mac.
 
 ℹ️  If you just want the core software for use with C++, you can stop here. If you want to use Bertini2 with Python, keep going.
 
@@ -52,7 +57,7 @@ These instructions assume you have CMake, a modern C++ compiler.
 
 6. `cd b2/python_bindings`
 
-7. Install `eigenpy`.  From Conda, `conda install conda-forge::eigenpy`.  From Homebrew, `brew install eigenpy`.  
+7. Install `eigenpy`.  From Mamba etc, `mamba install eigenpy`.  From Homebrew, `brew install eigenpy`.  
 
 8. `mkdir build && cd build`
 
