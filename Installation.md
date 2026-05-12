@@ -20,8 +20,8 @@ I find the error messages from `pip install .` from top level rather unhelpful a
 
 
 These instructions assume you have CMake, a modern C++ compiler. 
-* Bertini is developed on MacOS and Linux, these instructions have not been tested on Windows.  That's a work in progress.
-* We're working on pre-built wheels to eliminate this whole building from source thing, but it's a work in progress.
+* Bertini 2 is developed on MacOS and Linux.  We also have it working on Windows at this point, with dependencies resolved by Micromamba or similar package manager.
+* We're working on pre-built wheels to eliminate this whole building from source thing.  We're almost done as of mid-May 2026.
 
 
 ## Install dependencies, clone the repo
