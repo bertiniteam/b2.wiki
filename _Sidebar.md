@@ -15,4 +15,6 @@
 
 ## [[Contributors|Contributors]]
 
+## [[History|History]]
+
 ## [Bertini 1 webpage](http://bertini.nd.edu)
