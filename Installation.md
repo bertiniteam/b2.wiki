@@ -55,4 +55,4 @@ With `pip install --no-build-isolation -e .`, instead of copying the `.so` to si
 1. `pip install --no-build-isolation -e .` — once, sets everything up, builds into bld
 2. Change C++ code
 3. `cmake --build bld` — recompile
-4. In Python, `import bertini2` — picks up new `.so` immediately
+4. In Python, `import bertini` — picks up new `.so` immediately
