@@ -11,7 +11,6 @@
 - [[Core Coding tools|Core Coding Tools]]
 - [[Developer guidelines|Developer Guidelines]]
 - [[Developer how-to's|Developer Howtos]]
-- [[Milestones|milestones]]
 - [[Miscellaneous|Miscellaneous]]
 - [[Variable precision data types|Variable precision data types]]
 
