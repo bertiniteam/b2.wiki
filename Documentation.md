@@ -1,8 +1,8 @@
 # Documentation
 
-The documentation for the specific products in Bertini2 -- the C++ core and PyBertini right now, are available on a separate documentation server.
+[The documentation](https://bertini2.org/) for the specific products in Bertini2 -- the C++ core and the Python bindings -- can be found on GitHub.io with automatically generated documentation for the latest release.
 
 ## Where to find
 
-* C++ core --[doc.bertini2.org/core](https://doc.bertini2.org/core)
-* PyBertini -- [doc.bertini2.org/pybertini](https://doc.bertini2.org/pybertini)
+* The C++ core --[bertini2.org/cpp](https://bertini2.org/cpp)
+* Python bindings --  [bertini2.org/python](https://bertini2.org/python/)
