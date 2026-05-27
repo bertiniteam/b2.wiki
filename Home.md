@@ -10,9 +10,13 @@ The NSF has kindly chosen to support this redevelopment through awards to Univer
 
 # Get involved
 
-A few central developers are currently working on core development, along with code reviewers and testers.  If you are interested in contributing to this project, please contact a member of the core development team - see the page of [contributors](https://github.com/bertiniteam/b2/wiki/Contributors).
+A few central developers are currently working on core development.  If you are interested in contributing, please contact a member of the development team - see [contributors](https://github.com/bertiniteam/b2/wiki/Contributors).
 
 # Status
+
+### May 2026 part 2
+
+We did a release 2.0.1, getting Bertini 2 into PyPI finally.  We shortly followed with 2.0.2, extending the supported Python versions to 3.9-3.14 for each of MacOS Apple Silicon, ManyLinux, and Windows.  This was a huge milestone.  Now you can just pip install bertini2, and then `import bertini` to gain access to the library.  There are still a bunch of rough edges, but it's at least not a problem to install any more.
 
 ### May 2026
 
