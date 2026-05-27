@@ -14,6 +14,5 @@
 - [[Variable precision data types|Variable precision data types]]
 
 ## [[Contributors|Contributors]]
----
 
 ## [Bertini 1 webpage](http://bertini.nd.edu)
