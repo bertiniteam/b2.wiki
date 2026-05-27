@@ -21,7 +21,7 @@ We're working on it. First, PyPI.
 # Building from source
 
 These instructions assume you have CMake, a modern C++ compiler. 
-* Bertini 2 is developed on MacOS and Linux.  We also have it working on Windows at this point, with dependencies resolved by Micromamba or similar package manager.  On Windows, it works with Python 3.11 and before.  We're working on later versions.
+* Bertini 2 is developed on MacOS and Linux.  We also have it working on Windows at this point, with dependencies resolved by Micromamba or similar package manager.  We have tested through Python 3.14.
 
 ## First, install dependencies, clone the repo
 
@@ -29,9 +29,9 @@ These instructions assume you have CMake, a modern C++ compiler.
     * We recommend Mamba or Micromamba because they have all of the packages in one spot with the right versions, and they're free  
     * Homebrew on MacOS makes these things kinda easy, too. Using both Homebrew AND Mamba at the same time on MacOS is kinda tricky to get the environment variables right.  I suggest you choose one.
 
-    a. With mamba: `mamba create -n b2 && mamba activate b2`, `mamba install gmp mpfr mpc cmake boost eigen eigenpy libboost-python numpy`. Your system also needs the `build-essential` package, it is likely installed by default.
+    a. With mamba: `mamba create -n b2 && mamba activate b2`, `mamba install gmp mpfr mpc cmake boost eigen eigenpy libboost-python numpy`. Your system also needs the `build-essential` package; it is likely installed by default.
 
-    b. With another packager manager: `$PACKAGE_MANAGER install gmp mpfr mpc cmake boost eigen boost-python3 build-essential`, `pip install numpy`.   If you're using `apt`, then you need the `*-dev` or `-dev-all` versions of some of these packages. 
+    b. With another packager manager: `$PACKAGE_MANAGER install gmp mpfr mpc cmake boost eigen eigenpy boost-python3 build-essential`, `pip install numpy`.   If you're using `apt`, then you need the `*-dev` or `-dev-all` versions of some of these packages. 
 
 2. Clone and move in.  `git clone https://github.com/bertiniteam/b2`, then `cd b2`.
 
